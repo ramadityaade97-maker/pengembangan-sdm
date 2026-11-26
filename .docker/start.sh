@@ -26,6 +26,21 @@ fi
 printf 'error_log = /dev/stderr\nlog_errors = 1\ndisplay_errors = Off\n' \
     > /usr/local/etc/php/conf.d/zz-container-logging.ini
 
+# database/database.sqlite is excluded from the build context, so when no
+# database is configured SQLite is the fallback connection and it will not
+# create its own file. Laravel's own scaffolding does the same touch before
+# migrating, and composer.json's post-create-project script is where this
+# project already does it.
+[ -f database/database.sqlite ] || touch database/database.sqlite
+
+# Running the migration must not take the site down when it fails. Sessions and
+# cache default to file precisely so the public pages keep serving without a
+# database; only auth and the collaboration form ask for one. So a failure here
+# is reported to stderr and startup continues.
+if ! php artisan migrate --force; then
+    echo "start.sh: migrate gagal, halaman publik tetap dilayani" >&2
+fi
+
 # Clear and cache Laravel config for production
 php artisan config:cache
 php artisan route:cache

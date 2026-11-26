@@ -544,12 +544,25 @@ a { color: inherit; }
 
 .inbox-item-foot { margin-top: 14px; }
 
+/* Account settings block (change password) */
+.inbox-settings {
+    margin-top: 44px;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+}
+.inbox-settings h2 { margin: 0 0 8px; font-size: 1.25rem; }
+.inbox-settings-lede { margin: 0 0 22px; color: var(--ink-soft); font-size: 0.95rem; }
+/* The form runs full width of the 900px column, which is wider than the auth
+   card the field styles were tuned for, so the inputs are capped. */
+.inbox-settings-form { max-width: 460px; }
+
 @media (max-width: 768px) {
     .auth-page { padding: 28px 16px 48px; }
     .auth-card { padding: 24px 20px; }
     .inbox-bar { flex-wrap: wrap; }
     .inbox-bar-right { width: 100%; justify-content: space-between; }
     .inbox-meta { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .inbox-settings { margin-top: 32px; padding-top: 24px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

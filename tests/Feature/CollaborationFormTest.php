@@ -14,7 +14,7 @@ class CollaborationFormTest extends TestCase
         'name' => 'Rina Wulandari',
         'organisation' => 'Dinas SDM Kota Denpasar',
         'email' => 'rina@contoh.go.id',
-        'phone' => '08123456789',
+        'phone' => '087865309966',
         'message' => 'Kami membutuhkan Diklat Jabatan untuk 40 aparatur pada kuartal depan.',
     ];
 
@@ -52,8 +52,9 @@ class CollaborationFormTest extends TestCase
 
     public function test_the_confirmation_does_not_promise_an_email_reply_time(): void
     {
-        // The site has no working mail transport, so any "we reply within N
-        // hours" line would be a promise the system cannot keep.
+        // The form emails the team a copy of the submission; it does not start
+        // a conversation. Any "we reply within N hours" line would be a promise
+        // the system cannot keep, so the wording stays free of deadlines.
         $this->post('/kolaborasi', self::VALID);
 
         $html = $this->get('/kolaborasi')->getContent();
@@ -70,7 +71,7 @@ class CollaborationFormTest extends TestCase
         $html = $this->get('/kolaborasi')->getContent();
 
         $this->assertStringContainsString('mailto:halo@denpasarinstitute.com', $html);
-        $this->assertStringContainsString('tel:+62218189896', $html);
+        $this->assertStringContainsString('tel:087865309966', $html);
     }
 
     public function test_an_empty_submission_is_rejected_and_stores_nothing(): void

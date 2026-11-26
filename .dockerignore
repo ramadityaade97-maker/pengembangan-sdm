@@ -34,3 +34,7 @@ storage/framework/sessions/*
 storage/framework/views/*
 public/build
 public/hot
+
+# Development data, not tracked by git so .gitignore does not keep it out of
+# the build context. The container creates and migrates its own database.
+database/*.sqlite*

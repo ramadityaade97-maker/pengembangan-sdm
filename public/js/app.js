@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', function(){
   }
 
   // active link on scroll via IntersectionObserver
-  const sections = ['','tentang-kami','galeri','program'].map(id=>{
+  const sections = ['','tentang-kami','berita-terkini','program'].map(id=>{
     if(!id) return {id:'', el: document.documentElement};
     const el=document.getElementById(id);
     return el ? {id, el} : null;
@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', function(){
         }
       });
     }, {threshold:[0.3,0.6], rootMargin:'-18% 0px -62% 0px'});
-    ['tentang-kami','galeri','program'].forEach(id=>{
+    ['tentang-kami','berita-terkini','program'].forEach(id=>{
       const el=document.getElementById(id);
       if(el) obs.observe(el);
     });

@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Console\Commands\MakeInboxUser as InboxUserCommand;
 use App\Models\CollaborationRequest;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
@@ -25,6 +26,9 @@ class CollaborationInboxController extends Controller
         $view = view('pengajuan', [
             'requests' => CollaborationRequest::latest()->get(),
             'total' => CollaborationRequest::count(),
+            // Shown under the new-password field so the hint cannot drift away
+            // from what the validator actually accepts.
+            'minPasswordLength' => InboxUserCommand::MIN_LENGTH,
         ]);
 
         // One confirmation buys one visit. Without this the password.confirm

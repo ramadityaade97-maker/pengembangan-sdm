@@ -7,7 +7,7 @@
     <meta name="description" content="Lembaga riset independen untuk kebijakan publik: pengembangan SDM, lokakarya, dan program pelatihan yang disesuaikan dengan kebutuhan organisasi.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Poppins:wght@400;500;600;700&family=Petit+Formal+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
     <!-- Tailwind CSS CDN configured with preflight: false to preserve existing custom styles -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -45,13 +45,13 @@
         <div class="nav-links-pill" id="navLinksPill">
             <a href="/" class="nav-link active" data-label="Beranda">Beranda</a>
             <a href="#tentang-kami" class="nav-link" data-label="Tentang">Tentang</a>
-            <a href="#galeri" class="nav-link" data-label="Galeri">Galeri</a>
+            <a href="#berita-terkini" class="nav-link" data-label="Berita Terkini">Berita</a>
             <a href="#program" class="nav-link" data-label="Program">Program</a>
         </div>
 
         <!-- CTA + mobile toggle -->
         <div class="nav-actions">
-            <a href="#program" class="nav-cta-elegant">
+            <a href="/kolaborasi" class="nav-cta-elegant">
                 <span>Ajukan Kolaborasi</span>
                 <span class="nav-cta-arrow">↗</span>
             </a>
@@ -67,9 +67,9 @@
     <div id="navMobile" class="nav-mobile">
         <a href="/" class="nav-mobile-link active">Beranda</a>
         <a href="#tentang-kami" class="nav-mobile-link">Tentang</a>
-        <a href="#galeri" class="nav-mobile-link">Galeri</a>
+        <a href="#berita-terkini" class="nav-mobile-link">Berita</a>
         <a href="#program" class="nav-mobile-link">Program</a>
-        <a href="#program" class="nav-mobile-cta">Ajukan Kolaborasi ↗</a>
+        <a href="/kolaborasi" class="nav-mobile-cta">Ajukan Kolaborasi ↗</a>
     </div>
 </nav>
 
@@ -94,7 +94,7 @@
 
         <div id="heroElegant" class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-32 pb-10 sm:pb-12">
             <div class="mt-8 grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-                <div class="lg:col-span-7">
+                <div class="lg:col-span-7" style="font-family: 'Plus Jakarta Sans', 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;">
                     <h1 class="m-0 display-type display-type-xl text-white">
                         <span class="block">Divisi</span>
                         <span class="block">Pengembangan</span>
@@ -128,7 +128,7 @@
                     </div>
                 </div>
                 <div class="lg:col-span-5 relative flex items-center justify-center lg:justify-end">
-                    <div class="relative w-full max-w-[380px] bg-white rounded-2xl border border-white/15 shadow-[0_24px_60px_rgba(0,0,0,.45)] overflow-hidden">
+                    <div class="relative w-full max-w-[380px] bg-white rounded-2xl border border-white/15 shadow-[0_24px_60px_rgba(0,0,0,.45)] overflow-hidden" style="font-family: 'Plus Jakarta Sans', 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;">
                         <div class="p-7 sm:p-8 text-center border-b border-slate-100">
                             <div class="mx-auto w-[112px] h-[112px] rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-center overflow-hidden">
                                 <img src="{{ asset('images/LogoSDM.png') }}" alt="" class="w-[92px] h-[92px] object-contain">
@@ -271,7 +271,7 @@
                             </div>
 
                             <div class="pc-footer pt-3 border-t border-slate-100 text-xs font-semibold text-[#1D4ED8]">
-                                <span class="group-hover:underline">Pelajari program</span>
+                                <span>Pelajari program</span>
                                 </div>
                         </div>
                     </a>
@@ -303,7 +303,7 @@
                             </div>
 
                             <div class="pc-footer pt-3 border-t border-slate-100 text-xs font-semibold text-[#1D4ED8]">
-                                <span class="group-hover:underline">Pelajari program</span>
+                                <span>Pelajari program</span>
                                 </div>
                         </div>
                     </a>
@@ -335,7 +335,7 @@
                             </div>
 
                             <div class="pc-footer pt-3 border-t border-slate-100 text-xs font-semibold text-[#1D4ED8]">
-                                <span class="group-hover:underline">Pelajari program</span>
+                                <span>Pelajari program</span>
                                 </div>
                         </div>
                     </a>
@@ -367,7 +367,7 @@
                             </div>
 
                             <div class="pc-footer pt-3 border-t border-slate-100 text-xs font-semibold text-[#1D4ED8]">
-                                <span class="group-hover:underline">Pelajari program</span>
+                                <span>Pelajari program</span>
                                 </div>
                         </div>
                     </a>
@@ -399,7 +399,7 @@
                             </div>
 
                             <div class="pc-footer pt-3 border-t border-slate-100 text-xs font-semibold text-[#1D4ED8]">
-                                <span class="group-hover:underline">Pelajari program</span>
+                                <span>Pelajari program</span>
                                 </div>
                         </div>
                     </a>
@@ -431,7 +431,7 @@
                             </div>
 
                             <div class="pc-footer pt-3 border-t border-slate-100 text-xs font-semibold text-[#1D4ED8]">
-                                <span class="group-hover:underline">Pelajari program</span>
+                                <span>Pelajari program</span>
                                 </div>
                         </div>
                     </a>
@@ -463,7 +463,7 @@
                             </div>
 
                             <div class="pc-footer pt-3 border-t border-slate-100 text-xs font-semibold text-[#1D4ED8]">
-                                <span class="group-hover:underline">Pelajari program</span>
+                                <span>Pelajari program</span>
                                 </div>
                         </div>
                     </a>
@@ -495,12 +495,7 @@
                             </div>
 
                             <div class="pc-footer pt-3 border-t border-slate-100 text-xs font-semibold text-[#1D4ED8]">
-                                <span class="group-hover:underline">Pelajari program</span>
-                                <span class="w-8 h-8 rounded-full bg-blue-50 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center transition-colors duration-200">
-                                    <svg class="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                                    </svg>
-                                </span>
+                                <span>Pelajari program</span>
                             </div>
                         </div>
                     </a>
@@ -530,109 +525,202 @@
     </section>
 
 <section id="tentang-kami" class="relative py-16 lg:py-24 bg-[#FCFCF9] text-slate-800 font-sans border-y border-[#EDE9E3]">
+    {{-- Scoped skin. The page already runs an editorial identity in "Berita
+         Terkini" (Fraunces display, hairline rules, numbered entries); this
+         block borrows that vocabulary so the two read as one publication,
+         while the paper ground and the script accent keep the section warm
+         rather than newsroom-cold. Everything is namespaced to #tentang-kami. --}}
+    <style>
+        #tentang-kami .about-display {
+            font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.06;
+        }
+        #tentang-kami .about-display em {
+            /* Same upright cut as the rest of the heading — only the colour
+               marks the phrase. */
+            font-style: normal;
+            color: #0A62F0;
+        }
+        #tentang-kami .about-num {
+            font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+            font-weight: 500;
+            font-variant-numeric: tabular-nums;
+        }
+        /* Entries are hairline-separated rows, not a bulleted list: the eye
+           reads them as a table of contents for the section. The tint only
+           appears where the row is genuinely interactive (the anchor), so the
+           static rows do not pretend to be clickable. */
+        #tentang-kami .about-item { border-top: 1px solid #E7E3DA; }
+        #tentang-kami .about-item .about-item-title { transition: color .2s ease; }
+        a.about-item:hover .about-item-title { color: #0A62F0; }
+        /* The lead entry is lifted out of the list into a card, so the single
+           most-requested program is the one thing a scanner can point at. */
+        #tentang-kami .about-lead {
+            background: #FFFFFF;
+            border: 1px solid #E7E3DA;
+            border-left: 3px solid #0A62F0;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, .04);
+        }
+        #tentang-kami .about-figure img { filter: saturate(.92); }
+        #tentang-kami .about-stat-value {
+            font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            #tentang-kami .about-cta-arrow { transition: transform .2s ease; }
+            #tentang-kami .about-cta:hover .about-cta-arrow { transform: translateX(3px); }
+        }
+    </style>
+
     <div class="max-w-[1140px] mx-auto px-4 sm:px-6 lg:px-8">
 
-        <div class="max-w-2xl">
-            <p class="text-[12px] font-semibold tracking-[0.08em] uppercase text-slate-500">Tentang kami</p>
-            <h2 class="section-title mt-3 text-[28px] sm:text-[36px] lg:text-[42px] text-slate-900">
-                Membangun SDM yang berdaya saing
-            </h2>
-            <p class="mt-4 text-[15px] leading-relaxed text-slate-600">
-                Divisi Pengembangan SDM Denpasar Institute menyusun program pelatihan yang
-                mengikuti kebutuhan nyata di tempat kerja.
-            </p>
-        </div>
-
-        <div class="mt-14 grid lg:grid-cols-12 gap-10 items-start">
-
+        <!-- Masthead: title left, standfirst right, closed by a double rule
+             that echoes the newsroom section further down the page. -->
+        <div class="grid lg:grid-cols-12 gap-y-4 gap-x-10 items-end">
+            <div class="lg:col-span-7">
+                <p class="text-[12px] font-semibold tracking-[0.14em] uppercase text-[#0A62F0] m-0">Tentang kami</p>
+                <h2 class="about-display mt-3 text-[30px] sm:text-[38px] lg:text-[46px] text-slate-900 m-0">
+                    Membangun SDM<br class="hidden sm:block">
+                    yang <em>berdaya saing</em>
+                </h2>
+            </div>
             <div class="lg:col-span-5">
-                <img src="{{ asset('images/denpasar-institute.png') }}" alt="Denpasar Institute"
-                     class="w-full rounded-xl border border-[#8A8178]">
+                <p class="text-[15px] leading-relaxed text-slate-600 m-0 lg:pb-1.5">
+                    Divisi Pengembangan SDM Denpasar Institute menyusun program pelatihan yang
+                    mengikuti kebutuhan nyata di tempat kerja.
+                </p>
+            </div>
+        </div>
+        <div class="mt-7 border-t-2 border-slate-900"></div>
 
-                <dl class="mt-6 space-y-4">
-                    <div class="flex items-baseline justify-between gap-4">
-                        <dt class="text-[14px] text-slate-600">Berdiri</dt>
-                        <dd class="text-[14px] font-semibold text-slate-900">2017</dd>
+        <div class="mt-12 grid lg:grid-cols-12 gap-x-12 gap-y-10 items-start">
+
+            <!-- Left: photograph, caption, then the facts as a stat rail
+                 rather than a definition list — the numbers carry the weight. -->
+            <div class="lg:col-span-5">
+                <figure class="about-figure m-0 relative">
+                    <div class="absolute -top-2.5 -left-2.5 w-16 h-16 border-t-2 border-l-2 border-[#0A62F0] pointer-events-none" aria-hidden="true"></div>
+                    <img src="{{ asset('images/denpasar-institute.png') }}" alt="Gedung Denpasar Institute di Tonja, Denpasar"
+                         class="relative w-full rounded-lg border border-[#E7E3DA] shadow-[0_1px_3px_rgba(15,23,42,.06)]">
+                    <figcaption class="mt-3 text-center text-[13px] text-slate-500">
+                        Denpasar Institute — pusat kajian publik, sejak 2017.
+                    </figcaption>
+                </figure>
+
+                <dl class="mt-8 grid grid-cols-3 border-y border-[#E7E3DA]">
+                    <div class="py-4 pr-3">
+                        <dt class="text-[11px] font-semibold tracking-[0.1em] uppercase text-slate-500 m-0">Berdiri</dt>
+                        <dd class="about-stat-value m-0 mt-1 text-[22px] leading-none text-slate-900">2017</dd>
                     </div>
-                    <div class="flex items-baseline justify-between gap-4">
-                        <dt class="text-[14px] text-slate-600">Berbasis di</dt>
-                        <dd class="text-[14px] font-semibold text-slate-900">Tonja, Denpasar</dd>
+                    <div class="py-4 px-3 border-x border-[#E7E3DA]">
+                        <dt class="text-[11px] font-semibold tracking-[0.1em] uppercase text-slate-500 m-0">Berbasis di</dt>
+                        <dd class="about-stat-value m-0 mt-1 text-[18px] leading-tight text-slate-900">Tonja,<br>Denpasar</dd>
                     </div>
-                    <div class="flex items-baseline justify-between gap-4">
-                        <dt class="text-[14px] text-slate-600">Acuan vokasi</dt>
-                        <dd class="text-[14px] font-semibold text-slate-900">SKKNI</dd>
+                    <div class="py-4 pl-3">
+                        <dt class="text-[11px] font-semibold tracking-[0.1em] uppercase text-slate-500 m-0">Acuan vokasi</dt>
+                        <dd class="about-stat-value m-0 mt-1 text-[22px] leading-none text-slate-900">SKKNI</dd>
                     </div>
                 </dl>
 
-                <p class="mt-5 text-[13px] leading-relaxed text-slate-500 border-t border-[#EDE9E3] pt-4">
+                <p class="mt-5 text-[13px] leading-relaxed text-slate-500 m-0">
                     Untuk studi jabatan, kami mengacu pada UU Nomor 14 Tahun 2005 tentang
                     Guru dan Dosen.
                 </p>
             </div>
 
+            <!-- Right: the five things, set as a numbered index. The first is
+                 the lead entry; the rest are hairline rows. -->
             <div class="lg:col-span-7">
-                <h3 class="text-[26px] sm:text-[30px] font-semibold leading-[1.15] -tracking-[0.02em] text-slate-900">
-                    Lima hal yang kami <span class="accent-script">kerjakan</span>
+                <h3 class="text-[24px] sm:text-[28px] font-semibold leading-[1.15] -tracking-[0.02em] text-slate-900 m-0">
+                    Lima hal yang kami kerjakan
                 </h3>
 
-                <div class="mt-6 rounded-xl bg-white border border-[#8A8178] p-5">
-                    <p class="text-[15px] font-semibold text-slate-900">
+                <div class="about-lead mt-6 rounded-lg p-5 sm:p-6">
+                    <p class="text-[16px] sm:text-[17px] font-semibold text-slate-900 m-0">
                         Penguatan kolaborasi tim dan sistem manajemen SDM
                     </p>
-                    <p class="mt-1.5 text-[14px] leading-relaxed text-slate-600">
+                    <p class="mt-2 text-[14px] leading-relaxed text-slate-600 m-0">
                         Program yang paling sering dibutuhkan organisasi, karena hasil kerja
                         satu tim bergantung pada sistem yang menopangnya.
                     </p>
                 </div>
 
-                <ul class="mt-5 space-y-3">
-                    <li class="flex items-center gap-3">
-                        <span class="w-1.5 h-1.5 rounded-full bg-[#78716C] shrink-0" aria-hidden="true"></span>
-                        <span class="text-[14px] leading-relaxed text-slate-700">Peningkatan motivasi dan loyalitas</span>
+                <ol class="mt-2 list-none p-0 m-0">
+                    <li class="about-item">
+                        <div class="flex items-baseline gap-4 sm:gap-5 py-4">
+                            <span class="about-num text-[13px] text-slate-400 w-6 shrink-0" aria-hidden="true">02</span>
+                            <span class="text-[15px] leading-snug text-slate-700">Peningkatan motivasi dan loyalitas</span>
+                        </div>
                     </li>
-                    <li class="flex items-center gap-3">
-                        <span class="w-1.5 h-1.5 rounded-full bg-[#78716C] shrink-0" aria-hidden="true"></span>
-                        <span class="text-[14px] leading-relaxed text-slate-700">Kompetensi teknis dan manajerial</span>
+                    <li class="about-item">
+                        <div class="flex items-baseline gap-4 sm:gap-5 py-4">
+                            <span class="about-num text-[13px] text-slate-400 w-6 shrink-0" aria-hidden="true">03</span>
+                            <span class="text-[15px] leading-snug text-slate-700">Kompetensi teknis dan manajerial</span>
+                        </div>
                     </li>
-                    <li class="flex items-center gap-3">
-                        <span class="w-1.5 h-1.5 rounded-full bg-[#78716C] shrink-0" aria-hidden="true"></span>
-                        <span class="text-[14px] leading-relaxed text-slate-700">Karakter dan etika profesional</span>
+                    <li class="about-item">
+                        <div class="flex items-baseline gap-4 sm:gap-5 py-4">
+                            <span class="about-num text-[13px] text-slate-400 w-6 shrink-0" aria-hidden="true">04</span>
+                            <span class="text-[15px] leading-snug text-slate-700">Karakter dan etika profesional</span>
+                        </div>
                     </li>
-                    <li class="flex items-center gap-3">
-                        <span class="w-1.5 h-1.5 rounded-full bg-[#78716C] shrink-0" aria-hidden="true"></span>
-                        <span class="text-[14px] leading-relaxed text-slate-700">Produktivitas dan efektivitas kerja</span>
+                    <li class="about-item">
+                        <div class="flex items-baseline gap-4 sm:gap-5 py-4">
+                            <span class="about-num text-[13px] text-slate-400 w-6 shrink-0" aria-hidden="true">05</span>
+                            <span class="text-[15px] leading-snug text-slate-700">Produktivitas dan efektivitas kerja</span>
+                        </div>
                     </li>
-                </ul>
+                    <li class="about-item" aria-hidden="true"></li>
+                </ol>
 
                 <div class="mt-8 flex flex-wrap items-center gap-3">
-                    <a href="#program" class="inline-flex items-center px-5 py-2.5 rounded-full bg-slate-900 text-white text-[13px] font-semibold no-underline hover:bg-slate-700 transition-colors">
+                    <a href="#program" class="about-cta inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-slate-900 text-white text-[13px] font-semibold no-underline hover:bg-[#0A62F0] transition-colors">
                         Lihat program
+                        <span class="about-cta-arrow" aria-hidden="true">&#8594;</span>
                     </a>
-                    <a href="mailto:halo@denpasarinstitute.com" class="inline-flex items-center px-5 py-2.5 rounded-full border border-[#8A8178] text-slate-700 text-[13px] font-semibold no-underline hover:border-slate-500 transition-colors">
+                    <a href="mailto:halo@denpasarinstitute.com" class="about-cta inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#8A8178] text-slate-700 text-[13px] font-semibold no-underline hover:border-slate-900 hover:text-slate-900 transition-colors">
                         Ajukan konsultasi
+                        <span class="about-cta-arrow" aria-hidden="true">&#8594;</span>
                     </a>
                 </div>
             </div>
         </div>
 
-        <div class="mt-14 grid md:grid-cols-2 gap-6">
+        <!-- Visi & Misi: one light, one dark, sharing a baseline so the pair
+             reads as a single spread instead of two stacked cards. -->
+        <div class="mt-16 grid md:grid-cols-2">
 
-            <div class="rounded-xl bg-white border border-[#8A8178] p-6">
-                <h3 class="text-[12px] font-semibold tracking-[0.08em] uppercase text-slate-500">Visi</h3>
-                <p class="mt-3 text-[16px] leading-relaxed text-slate-700">
+            <div class="bg-white border border-[#E7E3DA] border-b-0 md:border-b md:border-r-0 rounded-t-lg md:rounded-l-lg md:rounded-tr-none p-7 sm:p-8">
+                <h3 class="about-num text-center text-[24px] sm:text-[28px] leading-tight text-[#0A62F0] m-0">Visi</h3>
+                <p class="about-display mt-4 text-[19px] sm:text-[21px] leading-[1.45] text-slate-800 m-0">
                     Menjadi mitra pengembangan SDM yang kompeten dan berdaya saing, sehingga
                     individu dan organisasi mampu bekerja di era digital.
                 </p>
             </div>
 
-            <div class="rounded-xl bg-slate-900 p-6 text-white">
-                <h3 class="text-[12px] font-semibold tracking-[0.08em] uppercase text-slate-400">Misi</h3>
-                <ul class="mt-4 space-y-2.5">
-                    <li class="text-[15px] leading-relaxed text-slate-200">Pelatihan yang disusun bersama pemberi kerja</li>
-                    <li class="text-[15px] leading-relaxed text-slate-200">Penguatan karakter dan etika profesi</li>
-                    <li class="text-[15px] leading-relaxed text-slate-200">Pengembangan kepemimpinan dan kolaborasi</li>
-                    <li class="text-[15px] leading-relaxed text-slate-200">Peningkatan produktivitas kerja</li>
-                </ul>
+            <div class="bg-slate-900 rounded-b-lg md:rounded-r-lg md:rounded-l-none p-7 sm:p-8 text-white">
+                <h3 class="about-num text-center text-[24px] sm:text-[28px] leading-tight text-blue-300 m-0">Misi</h3>
+                <ol class="mt-4 list-none p-0 m-0 space-y-3">
+                    <li class="flex items-baseline gap-4">
+                        <span class="about-num text-[12px] text-blue-300/70 w-5 shrink-0" aria-hidden="true">01</span>
+                        <span class="text-[15px] leading-snug text-slate-200">Pelatihan yang disusun bersama pemberi kerja</span>
+                    </li>
+                    <li class="flex items-baseline gap-4">
+                        <span class="about-num text-[12px] text-blue-300/70 w-5 shrink-0" aria-hidden="true">02</span>
+                        <span class="text-[15px] leading-snug text-slate-200">Penguatan karakter dan etika profesi</span>
+                    </li>
+                    <li class="flex items-baseline gap-4">
+                        <span class="about-num text-[12px] text-blue-300/70 w-5 shrink-0" aria-hidden="true">03</span>
+                        <span class="text-[15px] leading-snug text-slate-200">Pengembangan kepemimpinan dan kolaborasi</span>
+                    </li>
+                    <li class="flex items-baseline gap-4">
+                        <span class="about-num text-[12px] text-blue-300/70 w-5 shrink-0" aria-hidden="true">04</span>
+                        <span class="text-[15px] leading-snug text-slate-200">Peningkatan produktivitas kerja</span>
+                    </li>
+                </ol>
             </div>
         </div>
     </div>
@@ -641,83 +729,186 @@
 
 
 <!-- =========================================
-     GALLERY DENPASAR INSTITUTE (CARD SLIDER - TAILWIND CSS)
+     BERITA TERKINI PENGEMBANGAN SDM DUNIA (CARD SLIDER - TAILWIND CSS)
 ========================================= -->
-<section id="galeri" class="relative py-20 bg-slate-100 text-slate-800 overflow-hidden font-sans border-t border-slate-200">
+<section id="berita-terkini" class="relative py-20 bg-[#F7F5F0] text-slate-800 overflow-hidden font-sans border-t border-[#E7E3DA]">
+    <style>
+        /* ================================================================
+           Berita Terkini: editorial newsroom skin.
+           Paper ground, Fraunces serif display, hairline rules, numbered
+           stories, monochrome photos. Scoped to this section (and its
+           lightbox) so the rest of the page keeps its own identity while
+           the gallery/filter/slider JS keeps working unchanged.
+           ================================================================ */
+        #berita-terkini .news-display {
+            font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.05;
+        }
+        #berita-terkini .news-display em {
+            font-style: normal;
+            color: #1D4ED8;
+        }
+
+        /* Flat hairline-bordered stories, no pill geometry, no soft shadow. */
+        #galleryTrack .gallery-card {
+            border-radius: 0;
+            border-color: #DAD5C9;
+            background: #fff;
+            box-shadow: none;
+        }
+        #galleryTrack .gallery-card:hover {
+            border-color: #16233B;
+            transform: translateY(-3px);
+            box-shadow: none;
+        }
+
+        /* With the nav arrows gone, a slim visible scrollbar is how a mouse
+           user can see the row moves and drag it directly. */
+        #galleryTrack {
+            scrollbar-width: thin;
+            scrollbar-color: #C9C3B5 transparent;
+        }
+        #galleryTrack::-webkit-scrollbar { height: 6px; }
+        #galleryTrack::-webkit-scrollbar-track { background: #E7E3DA; }
+        #galleryTrack::-webkit-scrollbar-thumb { background: #C9C3B5; }
+        #galleryTrack::-webkit-scrollbar-thumb:hover { background: #16233B; }
+
+        /* Photos read as print ink until you touch them, then bloom. */
+        #galleryTrack .gallery-card img {
+            filter: grayscale(100%);
+            transition: filter 0.6s ease, transform 0.7s ease;
+        }
+        #galleryTrack .gallery-card:hover img {
+            filter: grayscale(0);
+        }
+
+        /* Story headlines set in Fraunces. */
+        #galleryTrack .gallery-card h3 {
+            font-family: 'Fraunces', Georgia, serif;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            line-height: 1.3;
+        }
+
+        /* Square ink chips on the photo, square zoom control. */
+        #galleryTrack .gallery-zoom-btn {
+            border-radius: 0;
+            background: rgba(22, 35, 59, 0.88);
+        }
+        #galleryTrack .gallery-zoom-btn:hover { background: #1D4ED8; }
+
+        /* "Baca Berita" stays quiet ink text; the whole card is the target. */
+        #galleryTrack .gallery-view-detail { color: #16233B; }
+
+        /* Carousel marks: short rules instead of dots (scoped so the
+           program slider keeps its round dots). */
+        #galleryDots .carousel-dot::before {
+            width: 16px;
+            height: 3px;
+            border-radius: 0;
+            background: #CFC9BA;
+        }
+        #galleryDots .carousel-dot:hover::before { background: #16233B; }
+        #galleryDots .carousel-dot.is-active::before {
+            width: 34px;
+            background: #16233B;
+        }
+
+        /* Lightbox in the same key: sharp corners, serif title, drop cap. */
+        #galleryModalContent { border-radius: 0; }
+        #galleryModalTitle {
+            font-family: 'Fraunces', Georgia, serif;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            line-height: 1.2;
+        }
+        #galleryModalCategory {
+            border-radius: 0;
+            background: #1D4ED8;
+            font-weight: 600;
+        }
+        #galleryModalMeta { font-weight: 600; }
+        #galleryModalDesc::first-letter {
+            font-family: 'Fraunces', Georgia, serif;
+            font-weight: 600;
+            font-size: 2.5em;
+            line-height: 0.85;
+            float: left;
+            margin: 0.06em 0.1em 0 0;
+            color: #1D4ED8;
+        }
+        #galleryModalPrev,
+        #galleryModalNext,
+        #galleryModalCloseBtn,
+        #galleryModalClose { border-radius: 0; }
+
+        @media (prefers-reduced-motion: reduce) {
+            #galleryTrack .gallery-card img { transition: none; filter: grayscale(100%); }
+            #galleryTrack .gallery-card:hover img { filter: grayscale(100%); }
+        }
+    </style>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <!-- Header & Nav Buttons -->
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
+        <!-- Masthead -->
+        <div class="border-b-2 border-slate-900 pb-5 mb-6">
             <div>
-                <!-- Badge -->
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/90 border border-blue-200 text-blue-700 text-xs font-semibold tracking-wider uppercase mb-3 shadow-sm">
-                    
-                    Dokumentasi & Galeri
-                </div>
                 <!-- Title -->
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight m-0">
-                    Galeri <span class="text-[#1D4ED8]">Denpasar Institute</span>
+                <h2 class="news-display text-[2.3rem] sm:text-5xl lg:text-[3.2rem] text-slate-900 m-0">
+                    Berita Terkini <em>Pengembangan SDM Dunia</em>
                 </h2>
                 <!-- Subtitle -->
                 <p class="mt-3 text-slate-600 max-w-2xl text-sm sm:text-base leading-relaxed m-0">
-                    Dokumentasi visual kegiatan pelatihan pengembangan SDM, sertifikasi kepemimpinan, lokakarya strategis, serta penandatanganan kemitraan institusional.
+                    Perkembangan terbaru pengembangan sumber daya manusia dari seluruh dunia: kebijakan pasar kerja, tren talenta, dampak AI, hingga program reskilling berskala global.
                 </p>
-            </div>
-
-            <!-- Slider Navigation Buttons -->
-            <div class="flex items-center gap-3 self-start md:self-end">
-                <button id="galleryPrevBtn" type="button" aria-label="Slide sebelumnya" class="w-12 h-12 rounded-full bg-white hover:bg-blue-600 text-slate-700 hover:text-white border border-slate-200 shadow-sm hover:shadow-md flex items-center justify-center transition-all duration-200 active:scale-95 cursor-pointer group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
-                    <svg class="w-5 h-5 transition-transform duration-200 group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M15 19l-7-7 7-7" />
-                    </svg>
-                </button>
-                <button id="galleryNextBtn" type="button" aria-label="Slide berikutnya" class="w-12 h-12 rounded-full bg-white hover:bg-blue-600 text-slate-700 hover:text-white border border-slate-200 shadow-sm hover:shadow-md flex items-center justify-center transition-all duration-200 active:scale-95 cursor-pointer group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
-                    <svg class="w-5 h-5 transition-transform duration-200 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7" />
-                    </svg>
-                </button>
             </div>
         </div>
 
-        <!-- Filter Category Tabs -->
-        <div class="flex items-center gap-2 overflow-x-auto pb-4 mb-3" style="scrollbar-width: none; -ms-overflow-style: none;">
-            <button type="button" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 bg-blue-600 text-white shadow-sm shadow-blue-500/30 whitespace-nowrap cursor-pointer border-0" data-filter="all">
-                Semua Galeri
+        <!-- Section tabs -->
+        <div class="flex gap-6 overflow-x-auto border-b border-slate-300 mb-6" style="scrollbar-width: none; -ms-overflow-style: none;">
+            <button type="button" class="gallery-filter-btn pb-2.5 text-[13px] sm:text-sm font-medium text-slate-900 border-b-2 border-slate-900 transition-colors duration-200 whitespace-nowrap cursor-pointer" data-filter="all">
+                Semua Berita
             </button>
-            <button type="button" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 border border-slate-200/80 whitespace-nowrap cursor-pointer" data-filter="pelatihan">
-                Pelatihan SDM
+            <button type="button" class="gallery-filter-btn pb-2.5 text-[13px] sm:text-sm font-medium text-slate-600 hover:text-slate-900 border-b-2 border-transparent transition-colors duration-200 whitespace-nowrap cursor-pointer" data-filter="talenta">
+                Talenta & AI
             </button>
-            <button type="button" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 border border-slate-200/80 whitespace-nowrap cursor-pointer" data-filter="diklat">
-                Diklat Jabatan
+            <button type="button" class="gallery-filter-btn pb-2.5 text-[13px] sm:text-sm font-medium text-slate-600 hover:text-slate-900 border-b-2 border-transparent transition-colors duration-200 whitespace-nowrap cursor-pointer" data-filter="pelatihan">
+                Pendidikan & Pelatihan
             </button>
-            <button type="button" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 border border-slate-200/80 whitespace-nowrap cursor-pointer" data-filter="kerjasama">
-                Kerjasama & MoU
+            <button type="button" class="gallery-filter-btn pb-2.5 text-[13px] sm:text-sm font-medium text-slate-600 hover:text-slate-900 border-b-2 border-transparent transition-colors duration-200 whitespace-nowrap cursor-pointer" data-filter="kebijakan">
+                Kebijakan Global
             </button>
-            <button type="button" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 border border-slate-200/80 whitespace-nowrap cursor-pointer" data-filter="lokakarya">
-                Lokakarya & Riset
+            <button type="button" class="gallery-filter-btn pb-2.5 text-[13px] sm:text-sm font-medium text-slate-600 hover:text-slate-900 border-b-2 border-transparent transition-colors duration-200 whitespace-nowrap cursor-pointer" data-filter="riset">
+                Riset & Data
             </button>
         </div>
 
         <!-- Slider Track Container -->
         <div class="relative">
-            <div id="galleryTrack" class="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory py-4 px-1 cursor-grab active:cursor-grabbing select-none" style="scrollbar-width: none; -ms-overflow-style: none;">
+            <div id="galleryTrack" class="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory py-4 px-1 cursor-grab active:cursor-grabbing select-none">
 
                 <!-- Card 1 -->
-                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden" data-category="pelatihan">
+                {{-- The data-* attributes live on the card itself: it is the single
+                     source for the lightbox, so a card can never show one story
+                     while its buttons open another. --}}
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="talenta"
+                    data-img="{{ asset('images/berita/01-wef-future-of-jobs.jpg') }}"
+                    data-title="Peta Dunia Kerja 2030: 170 Juta Pekerjaan Baru dari AI"
+                    data-category-label="Talenta & AI"
+                    data-meta="Januari 2025 • World Economic Forum"
+                    data-desc="Laporan Future of Jobs Report 2025 memperkirakan 170 juta pekerjaan baru tercipta dan 92 juta pekerjaan tergeser hingga 2030, bersih 78 juta lapangan kerja. AI dan pemrosesan informasi menjadi pendorong transformasi terbesar bagi 86% perusahaan responden, disusul robotika, otomasi, dan transisi energi.">
                     <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
-                        <img src="{{ asset('images/gambar-programkami1.jpg') }}" alt="Pelatihan SDM Unggul" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <img src="{{ asset('images/berita/01-wef-future-of-jobs.jpg') }}" alt="Gedung pencakar langit kawasan bisnis global" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
                         
-                        <span class="absolute top-3.5 left-3.5 px-3 py-1 text-xs font-semibold bg-white text-blue-700">
-                            Pelatihan SDM
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Talenta & AI
                         </span>
 
-                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Perbesar Foto"
-                            data-img="{{ asset('images/gambar-programkami1.jpg') }}"
-                            data-title="Pelatihan Peningkatan Kapasitas SDM Unggul"
-                            data-category="Pelatihan SDM"
-                            data-meta="Januari 2026 • Denpasar, Bali"
-                            data-desc="Dokumentasi pelatihan komprehensif bersama Denpasar Institute untuk meningkatkan kapabilitas, etika profesi, dan daya saing sumber daya manusia di era disrupsi digital.">
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
                             </svg>
@@ -726,117 +917,58 @@
                         <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
                             <span class="flex items-center gap-1.5">
                                 <svg class="w-3.5 h-3.5 text-blue-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
-                                Denpasar, Bali
+                                World Economic Forum
                             </span>
-                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">Jan 2026</span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">Jan 2025</span>
                         </div>
                     </div>
 
                     <div class="p-5 flex flex-col flex-1 justify-between bg-white">
                         <div>
                             <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
-                                Pelatihan Kapasitas SDM Unggul
+                                170 Juta Pekerjaan Baru Menuju 2030
                             </h3>
                             <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
-                                Program intensif penguatan kompetensi teknis dan karakter profesional bagi organisasi modern.
+                                AI, otomasi, dan energi bersih memperebutkan 22% pekerjaan dunia; hampir 40% keterampilan berubah dalam lima tahun.
                             </p>
                         </div>
                         <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
-                            <span class="text-xs text-slate-500">Program inti</span>
-                            <button type="button" class="gallery-view-detail text-xs font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1 transition-colors cursor-pointer border-0 bg-transparent p-0 group/link"
-                                data-img="{{ asset('images/gambar-programkami1.jpg') }}"
-                                data-title="Pelatihan Peningkatan Kapasitas SDM Unggul"
-                                data-category="Pelatihan SDM"
-                                data-meta="Januari 2026 • Denpasar, Bali"
-                                data-desc="Dokumentasi pelatihan komprehensif bersama Denpasar Institute untuk meningkatkan kapabilitas, etika profesi, dan daya saing sumber daya manusia di era disrupsi digital.">
-                                Lihat Detail
-                                <span class="transition-transform duration-200 group-hover/link:translate-x-1">→</span>
-                            </button>
+                            <span class="text-xs text-slate-500">Future of Jobs 2025</span>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Card 2 -->
-                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden" data-category="diklat">
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="kebijakan"
+                    data-img="{{ asset('images/berita/02-ilo-green-skills.jpg') }}"
+                    data-title="ILO: Keterampilan Hijau & Digital Jadi Inti Tenaga Kerja 2030"
+                    data-category-label="Kebijakan Global"
+                    data-meta="Desember 2025 • ILO Workforce 2030"
+                    data-desc="Laporan ILO Workforce 2030 menegaskan pembangunan tenaga kerja bukan sekadar tantangan pengembangan keterampilan, melainkan investasi menuju ekonomi yang berkelanjutan dan merata. Laporan ini menyoroti kesenjangan keterampilan hijau dan digital yang menghambat transisi ekonomi, khususnya di negara berkembang.">
                     <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
-                        <img src="{{ asset('images/gambar-programkami2.jpg') }}" alt="Interview Coaching" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <img src="{{ asset('images/berita/02-ilo-green-skills.jpg') }}" alt="Panel surya dirawat pekerja energi terbarukan" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
                         
-                        <span class="absolute top-3.5 left-3.5 px-3 py-1 text-xs font-semibold bg-white text-slate-800">
-                            Diklat Jabatan
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Kebijakan Global
                         </span>
 
-                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Perbesar Foto"
-                            data-img="{{ asset('images/gambar-programkami2.jpg') }}"
-                            data-title="Executive Coaching & Interview Kepemimpinan"
-                            data-category="Diklat Jabatan"
-                            data-meta="Februari 2026 • Auditorium Denpasar Institute"
-                            data-desc="Simulasi wawancara terstandar dan bimbingan kepemimpinan eksklusif untuk persiapan promosi jabatan struktural di instansi pemerintah dan swasta.">
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
                             </svg>
                         </button>
+
 
                         <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
                             <span class="flex items-center gap-1.5">
                                 <svg class="w-3.5 h-3.5 text-indigo-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
-                                Auditorium DI
-                            </span>
-                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">Feb 2026</span>
-                        </div>
-                    </div>
-
-                    <div class="p-5 flex flex-col flex-1 justify-between bg-white">
-                        <div>
-                            <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
-                                Executive Coaching & Wawancara
-                            </h3>
-                            <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
-                                Pembekalan kecakapan komunikasi manajerial dan pemetaan kompetensi kepemimpinan strategis.
-                            </p>
-                        </div>
-                        <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
-                            <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
-                                <span class="w-2 h-2 rounded-full bg-indigo-500"></span> Executive Level
-                            </span>
-                            <button type="button" class="gallery-view-detail text-xs font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1 transition-colors cursor-pointer border-0 bg-transparent p-0 group/link"
-                                data-img="{{ asset('images/gambar-programkami2.jpg') }}"
-                                data-title="Executive Coaching & Interview Kepemimpinan"
-                                data-category="Diklat Jabatan"
-                                data-meta="Februari 2026 • Auditorium Denpasar Institute"
-                                data-desc="Simulasi wawancara terstandar dan bimbingan kepemimpinan eksklusif untuk persiapan promosi jabatan struktural di instansi pemerintah dan swasta.">
-                                Lihat Detail
-                                <span class="transition-transform duration-200 group-hover/link:translate-x-1">→</span>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 3 -->
-                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden" data-category="kerjasama">
-                    <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
-                        <img src="{{ asset('images/Kerjasama.jpg') }}" alt="Penandatanganan Kerjasama" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
-                        
-                        <span class="absolute top-3.5 left-3.5 px-3 py-1 text-xs font-semibold bg-white text-slate-800">
-                            Kerjasama & MoU
-                        </span>
-
-                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Perbesar Foto"
-                            data-img="{{ asset('images/Kerjasama.jpg') }}"
-                            data-title="Penandatanganan Nota Kesepahaman & Kemitraan Strategis"
-                            data-category="Kerjasama & MoU"
-                            data-meta="Desember 2025 • Ruang Kolaborasi DI"
-                            data-desc="Momentum penandatanganan kerja sama tripartit untuk penguatan riset kebijakan publik, asesmen kompetensi, dan pelatihan berkelanjutan.">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
-                            </svg>
-                        </button>
-
-                        <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
-                            <span class="flex items-center gap-1.5">
-                                <svg class="w-3.5 h-3.5 text-emerald-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
-                                Ruang Kolaborasi DI
+                                ILO · Jenewa
                             </span>
                             <span class="bg-black/60 px-2 py-0.5 text-[11px]">Des 2025</span>
                         </div>
@@ -845,193 +977,549 @@
                     <div class="p-5 flex flex-col flex-1 justify-between bg-white">
                         <div>
                             <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
-                                Kemitraan & Kolaborasi Strategis
+                                Membangun Tenaga Kerja 2030
                             </h3>
                             <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
-                                Kolaborasi resmi bersama lembaga pemerintah dan sektor swasta untuk peningkatan produktivitas SDM nasional.
+                                ILO menilai investasi keterampilan hijau dan digital adalah kunci transisi ekonomi yang berkelanjutan dan merata.
                             </p>
                         </div>
                         <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
                             <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
-                                <span class="w-2 h-2 rounded-full bg-emerald-500"></span> MoU Institusional
+                                Laporan Internasional
                             </span>
-                            <button type="button" class="gallery-view-detail text-xs font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1 transition-colors cursor-pointer border-0 bg-transparent p-0 group/link"
-                                data-img="{{ asset('images/Kerjasama.jpg') }}"
-                                data-title="Penandatanganan Nota Kesepahaman & Kemitraan Strategis"
-                                data-category="Kerjasama & MoU"
-                                data-meta="Desember 2025 • Ruang Kolaborasi DI"
-                                data-desc="Momentum penandatanganan kerja sama tripartit untuk penguatan riset kebijakan publik, asesmen kompetensi, dan pelatihan berkelanjutan.">
-                                Lihat Detail
-                                <span class="transition-transform duration-200 group-hover/link:translate-x-1">→</span>
-                            </button>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="riset"
+                    data-img="{{ asset('images/berita/03-oecd-skills-shortage.jpg') }}"
+                    data-title="OECD: Krisis Keterampilan Meluas di Ekonomi Maju"
+                    data-category-label="Riset & Data"
+                    data-meta="14 Oktober 2026 • OECD Skills Outlook"
+                    data-desc="Laporan OECD yang terbit 14 Oktober 2026 mencatat kekurangan keterampilan (skills shortage) masih persisten di sebagian besar ekonomi maju. OECD mendorong pendekatan skills-first, yaitu menilai pekerja berdasarkan kompetensi nyata, bukan sekadar gelar formal, untuk memperbesar pasok tenaga kerja terampil.">
+                    <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
+                        <img src="{{ asset('images/berita/03-oecd-skills-shortage.jpg') }}" alt="Tim profesional berdiskusi di ruang rapat" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
+                        
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Riset & Data
+                        </span>
+
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                            </svg>
+                        </button>
+
+
+                        <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
+                            <span class="flex items-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 text-emerald-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                                OECD · Paris
+                            </span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">Okt 2026</span>
+                        </div>
+                    </div>
+
+                    <div class="p-5 flex flex-col flex-1 justify-between bg-white">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
+                                Pendekatan Skills-First Naik Daun
+                            </h3>
+                            <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
+                                OECD menilai kompetensi nyata lebih relevan daripada gelar formal untuk mengatasi kekurangan talenta.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
+                                Laporan Riset
+                            </span>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Card 4 -->
-                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden" data-category="lokakarya">
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="talenta"
+                    data-img="{{ asset('images/berita/04-pwc-ai-workers.jpg') }}"
+                    data-title="PwC: Dua dari Tiga Pekerja Kini Memakai AI"
+                    data-category-label="Talenta & AI"
+                    data-meta="2026 • Global Workforce Hopes and Fears"
+                    data-desc="Survei Global Workforce Hopes and Fears 2026 milik PwC menemukan dua dari tiga pekerja kini menggunakan AI dalam pekerjaannya. Namun hanya 18% yang menempatkan pembelajaran dan pengembangan keterampilan sebagai faktor paling penting, sinyal bahwa budaya belajar berkelanjutan di tempat kerja belum benar-benar tumbuh.">
                     <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
-                        <img src="{{ asset('images/gambar-programkami3.jpg') }}" alt="Lokakarya SDM" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <img src="{{ asset('images/berita/04-pwc-ai-workers.jpg') }}" alt="Pekerja kantoran bekerja di depan komputer" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
                         
-                        <span class="absolute top-3.5 left-3.5 px-3 py-1 text-xs font-semibold bg-white text-slate-800">
-                            Lokakarya & Riset
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Talenta & AI
                         </span>
 
-                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Perbesar Foto"
-                            data-img="{{ asset('images/gambar-programkami3.jpg') }}"
-                            data-title="Lokakarya SDM: Sinergi Budaya Kerja Berkelanjutan"
-                            data-category="Lokakarya & Riset"
-                            data-meta="November 2025 • Ballroom Denpasar Institute"
-                            data-desc="Forum diskusi terfokus mengupas inovasi human capital, etika kepemimpinan, dan best practice pengelolaan talenta di Indonesia.">
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
                             </svg>
                         </button>
 
+
                         <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
                             <span class="flex items-center gap-1.5">
                                 <svg class="w-3.5 h-3.5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
-                                Ballroom DI
+                                PwC · Survei Global
                             </span>
-                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">Nov 2025</span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">2026</span>
                         </div>
                     </div>
 
                     <div class="p-5 flex flex-col flex-1 justify-between bg-white">
                         <div>
                             <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
-                                Lokakarya Sinergi SDM & Budaya Kerja
+                                AI Meluas, Budaya Belajar Tertinggal
                             </h3>
                             <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
-                                Diskusi panel dan lokakarya praktis mengenai penguatan etika kerja dan efektivitas tim kerja lintas divisi.
+                                Adopsi AI melesat, tetapi komitmen belajar masih rendah. Bagi pengembangan SDM, justru di situ peluangnya.
                             </p>
                         </div>
                         <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
                             <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
-                                <span class="w-2 h-2 rounded-full bg-amber-500"></span> Workshop Interaktif
+                                Survei Tenaga Kerja
                             </span>
-                            <button type="button" class="gallery-view-detail text-xs font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1 transition-colors cursor-pointer border-0 bg-transparent p-0 group/link"
-                                data-img="{{ asset('images/gambar-programkami3.jpg') }}"
-                                data-title="Lokakarya SDM: Sinergi Budaya Kerja Berkelanjutan"
-                                data-category="Lokakarya & Riset"
-                                data-meta="November 2025 • Ballroom Denpasar Institute"
-                                data-desc="Forum diskusi terfokus mengupas inovasi human capital, etika kepemimpinan, dan best practice pengelolaan talenta di Indonesia.">
-                                Lihat Detail
-                                <span class="transition-transform duration-200 group-hover/link:translate-x-1">→</span>
-                            </button>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Card 5 -->
-                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden" data-category="pelatihan">
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="riset"
+                    data-img="{{ asset('images/berita/05-deloitte-human-capital.jpg') }}"
+                    data-title="Deloitte: Keunggulan Manusia di Tengah Gelombang AI"
+                    data-category-label="Riset & Data"
+                    data-meta="2026 • Global Human Capital Trends"
+                    data-desc="Survei Deloitte Global Human Capital Trends 2026 menemukan hanya 27% responden yang merasa organisasinya mampu mengelola perubahan secara efektif. Deloitte menekankan keunggulan berkelanjutan kini bertumpu pada penilaian, kreativitas, dan keputusan manusia yang ditopang orkestrasi digital dan AI.">
                     <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
-                        <img src="{{ asset('images/gambar-programkami4.jpg') }}" alt="Karir Dosen" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <img src="{{ asset('images/berita/05-deloitte-human-capital.jpg') }}" alt="Dua profesional berjabat tangan di ruang kantor" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
                         
-                        <span class="absolute top-3.5 left-3.5 px-3 py-1 text-xs font-semibold bg-white text-slate-800">
-                            Pelatihan SDM
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Riset & Data
                         </span>
 
-                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Perbesar Foto"
-                            data-img="{{ asset('images/gambar-programkami4.jpg') }}"
-                            data-title="Pendampingan Karir & Sertifikasi Dosen"
-                            data-category="Pelatihan SDM"
-                            data-meta="Oktober 2025 • Hybrid Learning DI"
-                            data-desc="Bimbingan teknis peningkatan kompetensi dosen menuju jenjang fungsional tertinggi, penyusunan portofolio akademik, dan publikasi ilmiah bereputasi.">
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
                             </svg>
                         </button>
 
+
                         <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
                             <span class="flex items-center gap-1.5">
                                 <svg class="w-3.5 h-3.5 text-cyan-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
-                                Hybrid Center
+                                Deloitte Insights
                             </span>
-                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">Okt 2025</span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">2026</span>
                         </div>
                     </div>
 
                     <div class="p-5 flex flex-col flex-1 justify-between bg-white">
                         <div>
                             <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
-                                Akselerasi Jenjang Karir Profesional
+                                Membangun Keunggulan Manusia
                             </h3>
                             <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
-                                Pendampingan portofolio karir, asesmen kompetensi terpadu, dan pembinaan profesionalisme berkelanjutan.
+                                Hanya 27% organisasi siap mengelola perubahan; penilaian dan kreativitas manusia jadi penentu.
                             </p>
                         </div>
                         <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
                             <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
-                                <span class="w-2 h-2 rounded-full bg-cyan-500"></span> Sertifikasi Profesi
+                                Laporan Riset
                             </span>
-                            <button type="button" class="gallery-view-detail text-xs font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1 transition-colors cursor-pointer border-0 bg-transparent p-0 group/link"
-                                data-img="{{ asset('images/gambar-programkami4.jpg') }}"
-                                data-title="Pendampingan Karir & Sertifikasi Dosen"
-                                data-category="Pelatihan SDM"
-                                data-meta="Oktober 2025 • Hybrid Learning DI"
-                                data-desc="Bimbingan teknis peningkatan kompetensi dosen menuju jenjang fungsional tertinggi, penyusunan portofolio akademik, dan publikasi ilmiah bereputasi.">
-                                Lihat Detail
-                                <span class="transition-transform duration-200 group-hover/link:translate-x-1">→</span>
-                            </button>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Card 6 -->
-                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden" data-category="diklat">
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="pelatihan"
+                    data-img="{{ asset('images/berita/06-wef-reskilling.jpg') }}"
+                    data-title="Reskilling Revolution Menyasar 1 Miliar Manusia"
+                    data-category-label="Pendidikan & Pelatihan"
+                    data-meta="World Economic Forum • Menuju 2030"
+                    data-desc="Inisiatif Reskilling Revolution dari World Economic Forum dilaporkan on track menjangkau lebih dari 850 juta orang dengan pendidikan dan keterampilan yang lebih baik, termasuk dukungan akses AI bagi 120 juta pekerja. Targetnya: 1 miliar orang terdidik dan terampil pada 2030.">
                     <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
-                        <img src="{{ asset('images/gambar-programkami5.jpg') }}" alt="In House Training" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <img src="{{ asset('images/berita/06-wef-reskilling.jpg') }}" alt="Peserta mengikuti lokakarya pelatihan profesional" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
                         
-                        <span class="absolute top-3.5 left-3.5 px-3 py-1 text-xs font-semibold bg-white text-slate-800">
-                            Diklat Jabatan
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Pendidikan & Pelatihan
                         </span>
 
-                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Perbesar Foto"
-                            data-img="{{ asset('images/gambar-programkami5.jpg') }}"
-                            data-title="In-House Training & Tailor-Made Program"
-                            data-category="Diklat Jabatan"
-                            data-meta="September 2025 • Mitra Korporat"
-                            data-desc="Penyelenggaraan pelatihan internal di tempat mitra yang dirancang presisi sesuai tantangan bisnis dan budaya organisasi perusahaan.">
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
                             </svg>
                         </button>
 
+
                         <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
                             <span class="flex items-center gap-1.5">
                                 <svg class="w-3.5 h-3.5 text-purple-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
-                                On-Site Partner
+                                WEF · Davos
                             </span>
-                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">Sep 2025</span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">2030</span>
                         </div>
                     </div>
 
                     <div class="p-5 flex flex-col flex-1 justify-between bg-white">
                         <div>
                             <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
-                                Tailor-Made In-House Training Korporat
+                                Menuju 1 Miliar Orang Terampil
                             </h3>
                             <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
-                                Modul pelatihan eksklusif yang dikustomisasi penuh sesuai target sasaran dan performa organisasi.
+                                Lebih dari 850 juta orang telah dijangkau; 120 juta pekerja mendapat dukungan akses AI.
                             </p>
                         </div>
                         <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
                             <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
-                                <span class="w-2 h-2 rounded-full bg-purple-500"></span> Customized Program
+                                Inisiatif Global
                             </span>
-                            <button type="button" class="gallery-view-detail text-xs font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1 transition-colors cursor-pointer border-0 bg-transparent p-0 group/link"
-                                data-img="{{ asset('images/gambar-programkami5.jpg') }}"
-                                data-title="In-House Training & Tailor-Made Program"
-                                data-category="Diklat Jabatan"
-                                data-meta="September 2025 • Mitra Korporat"
-                                data-desc="Penyelenggaraan pelatihan internal di tempat mitra yang dirancang presisi sesuai tantangan bisnis dan budaya organisasi perusahaan.">
-                                Lihat Detail
-                                <span class="transition-transform duration-200 group-hover/link:translate-x-1">→</span>
-                            </button>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="talenta"
+                    data-img="{{ asset('images/berita/07-gartner-ai-rehiring.jpg') }}"
+                    data-title="Gartner: Pekerja yang Digantikan AI Bisa Direkrut Ulang"
+                    data-category-label="Talenta & AI"
+                    data-meta="September 2026 • Gartner Future of Work"
+                    data-desc="Gartner memprediksi hingga 2029 sebanyak 30% pekerja yang diberhentikan karena digantikan AI justru harus dipekerjakan kembali dengan biaya jauh lebih tinggi. Laporan empat pergeseran dunia kerja ini menyarankan organisasi memperlambat otomasi buta dan memprioritaskan penempatan ulang internal.">
+                    <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
+                        <img src="{{ asset('images/berita/07-gartner-ai-rehiring.jpg') }}" alt="Lengan robot industri bekerja di lini perakitan" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
+                        
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Talenta & AI
+                        </span>
+
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                            </svg>
+                        </button>
+
+
+                        <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
+                            <span class="flex items-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 text-rose-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                                Gartner
+                            </span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">Sep 2026</span>
+                        </div>
+                    </div>
+
+                    <div class="p-5 flex flex-col flex-1 justify-between bg-white">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
+                                Peringatan Gartner Soal PHK AI
+                            </h3>
+                            <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
+                                Prediksi hingga 2029: 30% pekerja yang digantikan AI harus direkrut kembali dengan biaya lebih mahal.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
+                                Analisis HR-Tech
+                            </span>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="kebijakan"
+                    data-img="{{ asset('images/berita/08-ilo-youth-employment.jpg') }}"
+                    data-title="ILO: Kaum Muda Sulit Dapat Pekerjaan Layak"
+                    data-category-label="Kebijakan Global"
+                    data-meta="2026 • ILO Global Employment Trends for Youth"
+                    data-desc="Laporan Global Employment Trends for Youth 2026 milik ILO mencatat pekerjaan layak makin sulit dijangkau kaum muda, dengan proyeksi tingkat pengangguran pemuda dunia mencapai 12,4%. ILO menekankan perlunya pelatihan kerja dan transisi sekolah-ke-kerja yang tertata.">
+                    <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
+                        <img src="{{ asset('images/berita/08-ilo-youth-employment.jpg') }}" alt="Para lulusan muda mengenakan toga wisuda" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
+                        
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Kebijakan Global
+                        </span>
+
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                            </svg>
+                        </button>
+
+
+                        <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
+                            <span class="flex items-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 text-sky-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                                ILO · Global
+                            </span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">2026</span>
+                        </div>
+                    </div>
+
+                    <div class="p-5 flex flex-col flex-1 justify-between bg-white">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
+                                Kaum Muda Sulit Dapat Kerja Layak
+                            </h3>
+                            <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
+                                ILO memproyeksikan pengangguran pemuda dunia menyentuh 12,4%; transisi sekolah-ke-kerja jadi fokus.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
+                                Laporan Tenaga Kerja
+                            </span>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="riset"
+                    data-img="{{ asset('images/berita/09-worldbank-human-capital.jpg') }}"
+                    data-title="Bank Dunia: Anak Lahir Hari Ini Produktif Setengahnya"
+                    data-category-label="Riset & Data"
+                    data-meta="12 Februari 2026 • World Bank"
+                    data-desc="Bank Dunia merilis Human Capital Index Plus pada 12 Februari 2026. Temuannya tajam: defisit gizi, rendahnya mutu belajar, dan minimnya keterampilan di tempat kerja menekan pendapatan generasi mendatang. Hampir 60% anak yang lahir hari ini paling banter akan setengah produktif dari potensinya.">
+                    <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
+                        <img src="{{ asset('images/berita/09-worldbank-human-capital.jpg') }}" alt="Anak-anak membaca buku bergambar" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
+                        
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Riset & Data
+                        </span>
+
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                            </svg>
+                        </button>
+
+
+                        <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
+                            <span class="flex items-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 text-teal-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                                World Bank
+                            </span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">Feb 2026</span>
+                        </div>
+                    </div>
+
+                    <div class="p-5 flex flex-col flex-1 justify-between bg-white">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
+                                Defisit Keterampilan Tekan Masa Depan
+                            </h3>
+                            <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
+                                Hampir 60% anak lahir hari ini berpotensi hanya setengah produktif tanpa perbaikan kesehatan dan mutu belajar.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
+                                Indeks Global
+                            </span>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 10 -->
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="pelatihan"
+                    data-img="{{ asset('images/berita/10-coursera-online-skills.jpg') }}"
+                    data-title="Coursera: Kesiapan AI Melampaui Kemampuan Manusia"
+                    data-category-label="Pendidikan & Pelatihan"
+                    data-meta="2026 • Global Skills Report · Coursera & Udemy"
+                    data-desc="Global Skills Report 2026 menganalisis data lebih dari 300 juta pelajar Coursera dan Udemy di 98 negara. Laporan ini menemukan kesiapan sebuah negara terhadap AI melaju lebih cepat daripada kemampuan nyata tenaga kerjanya, sehingga kecakapan manusia tetap menjadi pelengkap wajib pelatihan teknologi.">
+                    <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
+                        <img src="{{ asset('images/berita/10-coursera-online-skills.jpg') }}" alt="Mahasiswa belajar di depan komputer jinjing" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
+                        
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Pendidikan & Pelatihan
+                        </span>
+
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                            </svg>
+                        </button>
+
+
+                        <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
+                            <span class="flex items-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 text-orange-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                                Coursera & Udemy
+                            </span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">2026</span>
+                        </div>
+                    </div>
+
+                    <div class="p-5 flex flex-col flex-1 justify-between bg-white">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
+                                Keterampilan AI Belum Diringkas Manusia
+                            </h3>
+                            <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
+                                Data 300 juta pelajar di 98 negara: kesiapan AI negara melampaui kemampuan nyata warganya.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
+                                Laporan Riset
+                            </span>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 11 -->
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="talenta"
+                    data-img="{{ asset('images/berita/11-linkedin-career.jpg') }}"
+                    data-title="LinkedIn: Karyawan Kini Mengendalikan Karier Sendiri"
+                    data-category-label="Talenta & AI"
+                    data-meta="2026 • LinkedIn Talent Report"
+                    data-desc="LinkedIn Talent Report 2026 menyorot pergeseran peran: karyawan kini mengarahkan karierannya sendiri lewat pengembangan keterampilan personal, bukan menunggu program perusahaan. Mobilitas internal menguat dan pelatihan berbasis AI makin menjadi tumpuan perusahaan untuk menjaga retensi talenta.">
+                    <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
+                        <img src="{{ asset('images/berita/11-linkedin-career.jpg') }}" alt="Sekelompok profesional bertepuk tangan di kantor" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
+                        
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Talenta & AI
+                        </span>
+
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                            </svg>
+                        </button>
+
+
+                        <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
+                            <span class="flex items-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 text-blue-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                                LinkedIn Talent
+                            </span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">2026</span>
+                        </div>
+                    </div>
+
+                    <div class="p-5 flex flex-col flex-1 justify-between bg-white">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
+                                Karyawan Pengendali Karier Sendiri
+                            </h3>
+                            <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
+                                Mobilitas internal menguat; pengembangan keterampilan personal jadi penentu retensi talenta.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
+                                Tren Talenta
+                            </span>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 12 -->
+                <div class="gallery-card group flex-shrink-0 w-[290px] sm:w-[350px] md:w-[380px] bg-white rounded-xl border border-slate-200 shadow-sm hover:border-slate-300 hover:shadow-md transition-all duration-200 hover:-translate-y-0.5 snap-start flex flex-col overflow-hidden cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+                    role="button" tabindex="0" aria-haspopup="dialog"
+                    data-category="pelatihan"
+                    data-img="{{ asset('images/berita/12-unesco-tvet.jpg') }}"
+                    data-title="UNESCO: Pendidikan Vokasi Digital Jadi Fondasi SDM"
+                    data-category-label="Pendidikan & Pelatihan"
+                    data-meta="Digital Learning Week 2026 • UNESCO"
+                    data-desc="UNESCO Digital Learning Week 2026 menutup dengan penekanan pada kolaborasi komunitas TVET global. Pembelajaran digital dan pengembangan keterampilan dasar abad ke-21 bagi pendidik vokasi diletakkan sebagai fondasi pengembangan SDM lintas negara, termasuk bagi negara berkembang.">
+                    <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100">
+                        <img src="{{ asset('images/berita/12-unesco-tvet.jpg') }}" alt="Siswa sekolah kejuruan berlatih mengelas" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
+                        
+                        <span class="absolute top-3.5 left-3.5 px-2.5 py-1 text-[11px] font-semibold bg-[#16233B] text-white">
+                            Pendidikan & Pelatihan
+                        </span>
+
+                        <button type="button" class="gallery-zoom-btn absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200 cursor-pointer border-0" title="Baca Berita" aria-label="Baca berita">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                            </svg>
+                        </button>
+
+
+                        <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between text-white/90 text-xs font-medium">
+                            <span class="flex items-center gap-1.5">
+                                <svg class="w-3.5 h-3.5 text-violet-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                                UNESCO · TVET
+                            </span>
+                            <span class="bg-black/60 px-2 py-0.5 text-[11px]">2026</span>
+                        </div>
+                    </div>
+
+                    <div class="p-5 flex flex-col flex-1 justify-between bg-white">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-600 transition-colors duration-200 line-clamp-1 m-0">
+                                TVET Digital Jadi Fokus UNESCO
+                            </h3>
+                            <p class="mt-2 text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-2 m-0">
+                                Pembelajaran digital bagi pendidik vokasi menjadi fondasi pengembangan SDM lintas negara.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium flex items-center gap-1.5">
+                                Inisiatif Global
+                            </span>
+                            <span class="gallery-view-detail text-xs font-medium select-none">
+                                Baca Berita →
+                            </span>
                         </div>
                     </div>
                 </div>
@@ -1039,23 +1527,10 @@
             </div>
         </div>
 
-        <!-- Slider Progress / Dots & Indicator Footer -->
-        <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-slate-200/80">
-            <!-- Navigation Dots -->
+        <!-- Dots & swipe hint -->
+        <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-slate-300">
             <div id="galleryDots" class="flex items-center gap-2"></div>
-
-            <!-- Auto-slide status & Swipe hints -->
-            <div class="flex items-center gap-3 text-xs text-slate-500">
-                <span class="inline-flex items-center gap-1.5">
-                    <span id="galleryAutoStatus" class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                    <span id="galleryAutoText">Auto-slider aktif</span>
-                </span>
-                <span class="text-slate-300">•</span>
-                <span class="inline-flex items-center gap-1">
-                    <span>Geser atau klik panah untuk melihat galeri</span>
-                    <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-                </span>
-            </div>
+            <p class="text-xs text-slate-600 m-0">Geser atau gulir untuk berita lainnya.</p>
         </div>
     </div>
 
@@ -1063,20 +1538,20 @@
     <div id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="galleryModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4 transition-all duration-300">
         <div class="relative max-w-2xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl transition-all duration-300 transform scale-95" id="galleryModalContent">
             <!-- Close Button -->
-            <button id="galleryModalClose" type="button" aria-label="Tutup galeri" class="absolute top-4 right-4 z-20 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center transition-colors duration-200 cursor-pointer border-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+            <button id="galleryModalClose" type="button" aria-label="Tutup berita" class="absolute top-4 right-4 z-20 w-11 h-11 rounded-full bg-black/60 hover:bg-blue-600 text-white flex items-center justify-center transition-colors duration-200 cursor-pointer border-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path></svg>
             </button>
 
             <!-- Modal Image Preview -->
             <div class="relative h-64 sm:h-80 w-full bg-slate-900 overflow-hidden">
-                <img id="galleryModalImg" src="" alt="Gallery Preview" class="w-full h-full object-cover">
+                <img id="galleryModalImg" src="" alt="Pratinjau Berita" class="w-full h-full object-cover">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
                 <div class="absolute bottom-4 left-6 right-6">
                     <span id="galleryModalCategory" class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-blue-600 text-white mb-2 shadow-sm">
                         Kategori
                     </span>
                     <h3 id="galleryModalTitle" class="text-xl sm:text-2xl font-bold text-white drop-shadow m-0">
-                        Judul Galeri
+                        Judul Berita
                     </h3>
                 </div>
             </div>
@@ -1084,13 +1559,33 @@
             <!-- Modal Content Body -->
             <div class="p-6 bg-white">
                 <div class="flex items-center gap-2 text-xs font-medium text-slate-500 mb-3" id="galleryModalMeta">
-                    <span>Tanggal & Lokasi</span>
+                    <span>Sumber & Tanggal</span>
                 </div>
                 <p id="galleryModalDesc" class="text-slate-700 text-sm sm:text-base leading-relaxed m-0">
-                    Deskripsi dokumentasi kegiatan.
+                    Isi berita akan tampil di sini.
                 </p>
-                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span class="text-xs text-slate-400 font-medium">Denpasar Institute • Dokumentasi Resmi</span>
+
+                <!-- Prev / next so the visitor can walk the gallery item by item -->
+                <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                    <button id="galleryModalPrev" type="button"
+                        class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold transition-colors duration-200 cursor-pointer border-0 flex items-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-slate-100">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+                        Sebelumnya
+                    </button>
+
+                    <span id="galleryModalCounter" class="text-xs font-medium text-slate-400 tabular-nums px-1">
+                        1 / 12
+                    </span>
+
+                    <button id="galleryModalNext" type="button"
+                        class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold transition-colors duration-200 shadow-sm shadow-blue-500/30 cursor-pointer border-0 flex items-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-blue-600">
+                        Berikutnya
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+                    <span class="text-xs text-slate-400 font-medium">Denpasar Institute • Kanal Berita Pengembangan SDM</span>
                     <button id="galleryModalCloseBtn" type="button" class="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold transition-colors duration-200 shadow-sm shadow-blue-500/30 cursor-pointer border-0">
                         Tutup
                     </button>
@@ -1104,13 +1599,20 @@
 <script>
 document.addEventListener('DOMContentLoaded', function() {
     const track = document.getElementById('galleryTrack');
-    const prevBtn = document.getElementById('galleryPrevBtn');
-    const nextBtn = document.getElementById('galleryNextBtn');
+
+    /* Every visit tells the day's stories in a different order. The cards are
+       shuffled before anything else reads the track, so the dots, the lightbox
+       paging and the category filters all follow along without noticing. */
+    const shuffled = Array.from(track.querySelectorAll('.gallery-card'));
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    shuffled.forEach((card) => track.appendChild(card));
+
     const filterBtns = document.querySelectorAll('.gallery-filter-btn');
     const cards = Array.from(document.querySelectorAll('.gallery-card'));
     const dotsContainer = document.getElementById('galleryDots');
-    const autoText = document.getElementById('galleryAutoText');
-    const autoStatus = document.getElementById('galleryAutoStatus');
 
     // Modal elements
     const modal = document.getElementById('galleryModal');
@@ -1122,6 +1624,9 @@ document.addEventListener('DOMContentLoaded', function() {
     const modalDesc = document.getElementById('galleryModalDesc');
     const modalClose = document.getElementById('galleryModalClose');
     const modalCloseBtn = document.getElementById('galleryModalCloseBtn');
+    const modalPrev = document.getElementById('galleryModalPrev');
+    const modalNext = document.getElementById('galleryModalNext');
+    const modalCounter = document.getElementById('galleryModalCounter');
 
     if (!track) return;
 
@@ -1159,11 +1664,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (dotsContainer) {
             const dots = dotsContainer.querySelectorAll('button');
             dots.forEach((d, i) => {
-                if (i === activeIdx) {
-                    d.className = 'w-6 h-2.5 rounded-full bg-blue-600 transition-all duration-200 cursor-pointer border-0 p-0';
-                } else {
-                    d.className = 'carousel-dot';
-                }
+                d.className = 'carousel-dot' + (i === activeIdx ? ' is-active' : '');
             });
         }
     }, { passive: true });
@@ -1174,30 +1675,13 @@ document.addEventListener('DOMContentLoaded', function() {
         return firstCard ? firstCard.offsetWidth + 24 : 360;
     };
 
-    if (prevBtn) {
-        prevBtn.addEventListener('click', () => {
-            track.scrollBy({ left: -getScrollStep(), behavior: 'smooth' });
-        });
-    }
-
-    if (nextBtn) {
-        nextBtn.addEventListener('click', () => {
-            const maxScroll = track.scrollWidth - track.clientWidth;
-            if (track.scrollLeft >= maxScroll - 10) {
-                track.scrollTo({ left: 0, behavior: 'smooth' });
-            } else {
-                track.scrollBy({ left: getScrollStep(), behavior: 'smooth' });
-            }
-        });
-    }
-
     // Filter cards
     filterBtns.forEach(btn => {
         btn.addEventListener('click', function() {
             filterBtns.forEach(b => {
-                b.className = 'gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 bg-white/90 hover:bg-blue-50 text-slate-700 hover:text-blue-600 border border-slate-200/80 whitespace-nowrap cursor-pointer';
+                b.className = 'gallery-filter-btn pb-2.5 text-[13px] sm:text-sm font-medium text-slate-600 hover:text-slate-900 border-b-2 border-transparent transition-colors duration-200 whitespace-nowrap cursor-pointer';
             });
-            this.className = 'gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 bg-blue-600 text-white shadow-sm shadow-blue-500/30 whitespace-nowrap cursor-pointer border-0';
+            this.className = 'gallery-filter-btn pb-2.5 text-[13px] sm:text-sm font-medium text-slate-900 border-b-2 border-slate-900 transition-colors duration-200 whitespace-nowrap cursor-pointer';
 
             const filter = this.getAttribute('data-filter');
             cards.forEach(card => {
@@ -1217,6 +1701,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Auto sliding functionality
     let autoInterval = null;
     let isUserInteracting = false;
+    let resumeTimer = null;
 
     function startAutoSlide() {
         if (autoInterval) clearInterval(autoInterval);
@@ -1231,22 +1716,25 @@ document.addEventListener('DOMContentLoaded', function() {
         }, 4000);
     }
 
+    /* The row keeps moving on its own. It steps aside only while someone is
+       actually handling it (drag, swipe, wheel, open lightbox) and picks back
+       up a moment after they stop, instead of going quiet for as long as the
+       pointer merely rests on top of the cards. */
     function pauseAutoSlide() {
         isUserInteracting = true;
-        if (autoStatus) autoStatus.className = 'w-2 h-2 rounded-full bg-amber-500';
-        if (autoText) autoText.textContent = 'Auto-slider jeda';
+        if (resumeTimer) { clearTimeout(resumeTimer); resumeTimer = null; }
     }
 
-    function resumeAutoSlide() {
-        isUserInteracting = false;
-        if (autoStatus) autoStatus.className = 'w-2 h-2 rounded-full bg-emerald-500';
-        if (autoText) autoText.textContent = 'Auto-slider aktif';
+    function resumeAutoSlide(delay) {
+        if (resumeTimer) clearTimeout(resumeTimer);
+        resumeTimer = setTimeout(() => {
+            isUserInteracting = false;
+            resumeTimer = null;
+        }, delay || 0);
     }
 
-    track.addEventListener('mouseenter', pauseAutoSlide);
-    track.addEventListener('mouseleave', resumeAutoSlide);
     track.addEventListener('touchstart', pauseAutoSlide, { passive: true });
-    track.addEventListener('touchend', () => setTimeout(resumeAutoSlide, 2000));
+    track.addEventListener('touchend', () => resumeAutoSlide(2500));
 
     startAutoSlide();
 
@@ -1268,6 +1756,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     track.addEventListener('mouseup', () => {
         isDown = false;
+        resumeAutoSlide(3000);
     });
 
     track.addEventListener('mousemove', (e) => {
@@ -1278,17 +1767,38 @@ document.addEventListener('DOMContentLoaded', function() {
         track.scrollLeft = scrollLeftVal - walk;
     });
 
+    /* A mouse wheel has no sideways axis, so map a vertical wheel onto the
+       track while it still has room in that direction. At either end the
+       event is handed back to the page, so the visitor can keep scrolling
+       past this section instead of getting stuck on it. */
+    track.addEventListener('wheel', (e) => {
+        if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+        const maxScroll = track.scrollWidth - track.clientWidth;
+        if (maxScroll <= 0) return;
+        const forward = e.deltaY > 0;
+        if ((forward && track.scrollLeft >= maxScroll - 1) ||
+            (!forward && track.scrollLeft <= 0)) return;
+        e.preventDefault();
+        const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? track.clientWidth : 1;
+        pauseAutoSlide();
+        track.scrollBy({ left: e.deltaY * unit, behavior: 'instant' });
+        resumeAutoSlide(2500);
+    }, { passive: false });
+
     // Modal / Lightbox handling
     let lastFocused = null;
+    let currentIndex = 0;
 
-    function openModal(data) {
+    function openModal(data, index) {
         lastFocused = document.activeElement;
         pauseAutoSlide();
-        modalImg.src = data.img;
-        modalTitle.textContent = data.title;
-        modalCategory.textContent = data.category;
-        modalMeta.textContent = data.meta;
-        modalDesc.textContent = data.desc;
+
+        // Remember where we are so the prev/next buttons can walk the gallery.
+        if (typeof index === 'number' && index >= 0) {
+            currentIndex = index;
+        }
+
+        renderModalCard();
 
         modal.classList.remove('hidden');
         modal.classList.add('flex');
@@ -1298,6 +1808,36 @@ document.addEventListener('DOMContentLoaded', function() {
             modalContent.classList.add('scale-100');
             modalClose.focus();
         }, 10);
+    }
+
+    /* Reads the explanation off whichever card is currently selected. The data
+       lives on the card itself, so the image, the title and the text can never
+       drift apart the way three duplicated copies of the same attributes could. */
+    function renderModalCard() {
+        const card = cards[currentIndex];
+        if (!card) return;
+
+        modalImg.src = card.getAttribute('data-img');
+        modalImg.alt = card.getAttribute('data-title') || 'Berita';
+        modalTitle.textContent = card.getAttribute('data-title');
+        modalCategory.textContent = card.getAttribute('data-category-label');
+        modalMeta.textContent = card.getAttribute('data-meta');
+        modalDesc.textContent = card.getAttribute('data-desc');
+        modalCounter.textContent = (currentIndex + 1) + ' / ' + cards.length;
+
+        // The visitor should not be able to page past either end.
+        if (modalPrev) modalPrev.disabled = currentIndex === 0;
+        if (modalNext) modalNext.disabled = currentIndex === cards.length - 1;
+    }
+
+    /* Step to the neighbouring card. Clamped rather than wrapped: the buttons
+       are disabled at each end, so going past them should not be possible by
+       keyboard either. */
+    function stepModal(direction) {
+        const next = currentIndex + direction;
+        if (next < 0 || next >= cards.length) return;
+        currentIndex = next;
+        renderModalCard();
     }
 
     function closeModal() {
@@ -1328,17 +1868,44 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
 
-    document.querySelectorAll('.gallery-zoom-btn, .gallery-view-detail').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            openModal({
-                img: btn.getAttribute('data-img'),
-                title: btn.getAttribute('data-title'),
-                category: btn.getAttribute('data-category'),
-                meta: btn.getAttribute('data-meta'),
-                desc: btn.getAttribute('data-desc')
-            });
+    /* A drag on the track scrolls the carousel. Without this guard the browser
+       still fires a click at the end of the drag, which would pop the lightbox
+       open every time someone swiped the gallery. Anything that moved more than
+       a few pixels counts as a drag, not a tap. */
+    let dragStartX = null;
+
+    function isDrag(e) {
+        return dragStartX !== null && Math.abs(e.clientX - dragStartX) > 5;
+    }
+
+    cards.forEach((card, index) => {
+        card.addEventListener('mousedown', (e) => {
+            dragStartX = e.clientX;
         });
+
+        card.addEventListener('click', (e) => {
+            if (isDrag(e)) return;
+
+            // The zoom button lives inside the card. It opens the same lightbox,
+            // so let the click through instead of opening it twice.
+            if (e.target.closest('a')) return;
+
+            openModal(null, index);
+        });
+
+        // role="button" has to answer the keyboard too, or the card is reachable
+        // by Tab but cannot be opened without a mouse.
+        card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+                e.preventDefault();
+                openModal(null, index);
+            }
+        });
+    });
+
+    track.addEventListener('mouseup', () => {
+        // Cleared after the click that mouseup triggers has been dispatched.
+        setTimeout(() => { dragStartX = null; }, 0);
     });
 
     if (modalClose) modalClose.addEventListener('click', closeModal);
@@ -1349,9 +1916,20 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
+    if (modalPrev) modalPrev.addEventListener('click', () => stepModal(-1));
+    if (modalNext) modalNext.addEventListener('click', () => stepModal(1));
+
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        if (modal.classList.contains('hidden')) return;
+
+        if (e.key === 'Escape') {
             closeModal();
+        } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            stepModal(-1);
+        } else if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            stepModal(1);
         }
     });
 });
@@ -1365,6 +1943,21 @@ document.addEventListener('DOMContentLoaded', function() {
     const programTrack = document.getElementById('programTrack');
     const programPrevBtn = document.getElementById('programPrevBtn');
     const programNextBtn = document.getElementById('programNextBtn');
+
+    // Randomize the card order on every page load so the slider doesn't always
+    // start in the same sequence. Fisher–Yates over the track's cards, then
+    // re-append them in the new order. This runs before .program-card is
+    // queried below, so every downstream feature (dots, prev/next, auto-slide,
+    // drag) picks up the shuffled DOM order automatically.
+    if (programTrack) {
+        const shuffledCards = Array.from(programTrack.querySelectorAll('.program-card'));
+        for (let i = shuffledCards.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [shuffledCards[i], shuffledCards[j]] = [shuffledCards[j], shuffledCards[i]];
+        }
+        shuffledCards.forEach(card => programTrack.appendChild(card));
+    }
+
     const programCards = Array.from(document.querySelectorAll('.program-card'));
     const programDotsContainer = document.getElementById('programDots');
     const programAutoText = document.getElementById('programAutoText');
@@ -1521,6 +2114,31 @@ document.addEventListener('DOMContentLoaded', function() {
 <section class="section-4 relative overflow-hidden bg-[#020617] text-white border-t border-white/10">
         <style>
             .section-4 { background:#020617 !important; padding:0 !important; }
+
+            /* The footer is set in Plus Jakarta Sans while the rest of the page
+               stays in Poppins. Poppins is a geometric sans: at 13-14px its
+               perfectly circular o/e and short apertures read flat and stiff,
+               which is what made this footer feel rigid. Plus Jakarta Sans is
+               humanist, so it carries more warmth at small sizes without
+               changing the brand voice. Font-family is declared here rather
+               than through Tailwind so it wins over any utility added later. */
+            .section-4,
+            .section-4 a,
+            .section-4 h2,
+            .section-4 h3,
+            .section-4 p,
+            .section-4 button,
+            .section-4 span {
+                font-family: 'Plus Jakarta Sans', 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+            }
+            /* Column heads sit on the same colour as the links under them, so
+               weight and tracking have to do the separating. */
+            .section-4 h2 {
+                font-weight: 800;
+                letter-spacing: -0.01em;
+            }
+            .footer-link { font-weight: 500; }
+
             /* One hover colour for every link in the footer. These were three
                different blues and the contact rows slid sideways, so the same
                action read as three different actions. */
@@ -1528,6 +2146,78 @@ document.addEventListener('DOMContentLoaded', function() {
             .footer-link:hover, .footer-link:focus-visible{ color:#93C5FD; }
             .footer-contact-row{ transition: background .15s ease, border-color .15s ease; }
             .footer-contact-row:hover{ background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.16); }
+
+            /* "Tentang Kami" used to be a ghost pill sitting next to a solid
+               white button, so it read as an afterthought and was hidden below
+               sm. It now leads the row: brand gradient, its own glow, an arrow
+               that slides on hover, and no breakpoint hiding it.
+               Both gradient stops clear 4.5:1 with white text (#2563EB = 5.17,
+               #0A62F0 = 5.22). */
+            .footer-cta-about{
+                display:inline-flex;
+                align-items:center;
+                justify-content:center;
+                gap:.6rem;
+                min-height:44px;
+                padding:.9rem 1.7rem;
+                border-radius:999px;
+                background:linear-gradient(135deg,#2563EB 0%,#0A62F0 60%,#3B82F6 100%);
+                background-position:0% 50%;
+                background-size:180% 180%;
+                color:#fff;
+                font-size:.9375rem;
+                font-weight:800;
+                letter-spacing:.01em;
+                text-decoration:none;
+                box-shadow:0 14px 30px -10px rgba(37,99,235,.9);
+                transition:transform .2s ease, box-shadow .2s ease, background-position .35s ease;
+            }
+            .footer-cta-about:hover,
+            .footer-cta-about:focus-visible{
+                background-position:100% 50%;
+                transform:translateY(-2px);
+                box-shadow:0 20px 38px -10px rgba(37,99,235,1);
+            }
+            .footer-cta-about .cta-arrow{
+                display:inline-grid;
+                place-items:center;
+                width:1.5rem;
+                height:1.5rem;
+                border-radius:999px;
+                background:rgba(255,255,255,.24);
+                font-size:.8125rem;
+                line-height:1;
+                transition:transform .2s ease;
+            }
+            .footer-cta-about:hover .cta-arrow,
+            .footer-cta-about:focus-visible .cta-arrow{ transform:translateX(4px); }
+
+            /* css/app.css declares `a, a:hover { color:#ffffff !important }`,
+               which outranks the Tailwind `hover:text-slate-900` that used to
+               sit here. The pill turned white on hover while its label stayed
+               white, so the text vanished. The hover state is therefore
+               re-declared with !important on a (0,2,0) selector, which beats
+               `a:hover` at (0,1,1), and the border goes solid so it does not
+               dissolve into the white fill. */
+            .footer-cta-maps{
+                color:#fff !important;
+                transition:background-color .2s ease, border-color .2s ease, color .2s ease, transform .2s ease;
+            }
+            .footer-cta-maps:hover,
+            .footer-cta-maps:focus-visible{
+                background:#fff;
+                border-color:#fff;
+                color:#0F172A !important;
+                transform:translateY(-2px);
+            }
+
+            @media (prefers-reduced-motion: reduce){
+                .footer-cta-about,
+                .footer-cta-about .cta-arrow,
+                .footer-cta-maps{ transition:none; }
+                .footer-cta-about:hover,
+                .footer-cta-maps:hover{ transform:none; }
+            }
         </style>
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10">
             <div class="relative overflow-hidden rounded-xl border border-white/35 bg-white/[0.04] p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
@@ -1535,9 +2225,9 @@ document.addEventListener('DOMContentLoaded', function() {
                     <h3 class="m-0 text-white font-semibold text-[17px] sm:text-lg leading-tight">Siap Akselerasi SDM Organisasi Anda?</h3>
                     <p class="m-0 mt-1.5 text-slate-300 text-xs sm:text-sm leading-relaxed max-w-xl">Konsultasi dengan tim Denpasar Institute untuk memetakan kebutuhan SOP, diklat, dan asesmen kompetensi.</p>
                 </div>
-                <div class="flex items-center gap-3 shrink-0">
-                    <a href="/kolaborasi" class="inline-flex items-center px-6 py-3 rounded-full bg-white text-slate-900 text-sm font-semibold hover:bg-blue-600 hover:text-white transition-colors duration-200 no-underline">Ajukan Kolaborasi</a>
-                    <a href="#tentang-kami" class="hidden sm:inline-flex items-center px-5 py-3 rounded-full border border-white/25 text-white text-sm font-semibold hover:bg-white hover:text-slate-900 transition-colors duration-200 no-underline">Tentang Kami</a>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+                    <a href="#tentang-kami" class="footer-cta-about">Tentang Kami <span class="cta-arrow" aria-hidden="true">&#8594;</span></a>
+                    <a href="/kolaborasi" class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-white text-slate-900 text-sm font-semibold hover:bg-blue-600 hover:text-white transition-colors duration-200 no-underline">Ajukan Kolaborasi</a>
                 </div>
             </div>
         </div>
@@ -1564,7 +2254,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <nav class="flex flex-col gap-2.5">
                     <a href="/" class="footer-link text-slate-300 text-sm no-underline">Beranda</a>
                     <a href="#tentang-kami" class="footer-link text-slate-300 text-sm no-underline">Tentang</a>
-                    <a href="#galeri" class="footer-link text-slate-300 text-sm no-underline">Galeri</a>
+                    <a href="#berita-terkini" class="footer-link text-slate-300 text-sm no-underline">Berita</a>
                     <a href="#program" class="footer-link text-slate-300 text-sm no-underline">Program Kami</a>
                 </nav>
             </div>
@@ -1590,20 +2280,19 @@ document.addEventListener('DOMContentLoaded', function() {
                     </div>
                     <div class="footer-contact-row flex items-start gap-3 p-3 border border-white/10">
                         <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0"><img class="!w-4 !h-4 !m-0" src="{{ asset('images/phone.svg') }}" alt="" aria-hidden="true" style="filter: invert(28%) sepia(98%) saturate(2200%) hue-rotate(210deg);"></div>
-                        <div class="min-w-0"><p class="m-0 text-[11px] font-medium tracking-[0.08em] uppercase text-slate-400 leading-none">Telepon</p><a href="tel:+62218189896" class="footer-link m-0 mt-1 inline-block text-sm text-white no-underline leading-tight">+62 21 8189 896</a></div>
+                        <div class="min-w-0"><p class="m-0 text-[11px] font-medium tracking-[0.08em] uppercase text-slate-400 leading-none">WhatsApp</p><a href="https://wa.me/6287865309966?text=Halo%20Denpasar%20Institute%2C%20saya%20ingin%20menanyakan%20informasi%20lebih%20lanjut%20mengenai%20program%20dan%20layanan%20yang%20tersedia.%20Terima%20kasih." target="_blank" rel="noopener noreferrer" class="footer-link m-0 mt-1 inline-block text-sm text-white no-underline leading-tight">087865309966</a></div>
                     </div>
                     <div class="footer-contact-row flex items-start gap-3 p-3 border border-white/10">
                         <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0"><img class="!w-4 !h-4 !m-0" src="{{ asset('images/email.svg') }}" alt="" aria-hidden="true" style="filter: invert(28%) sepia(98%) saturate(2200%) hue-rotate(210deg);"></div>
                         <div class="min-w-0"><p class="m-0 text-[11px] font-medium tracking-[0.08em] uppercase text-slate-400 leading-none">Email</p><a href="mailto:halo@denpasarinstitute.com" class="footer-link m-0 mt-1 inline-block text-sm text-white no-underline leading-tight">halo@denpasarinstitute.com</a></div>
                     </div>
-                    <a href="https://maps.google.com/?q=Jl.+Genetri+IV+Tonja+Denpasar" target="_blank" rel="noopener noreferrer" class="mt-1 inline-flex items-center justify-center w-full min-h-[44px] px-4 py-2.5 rounded-full border border-white/25 text-white text-xs font-semibold no-underline transition-colors hover:bg-white hover:text-slate-900">Lihat di Google Maps</a>
+                    <a href="https://maps.google.com/?q=Jl.+Genetri+IV+Tonja+Denpasar" target="_blank" rel="noopener noreferrer" class="footer-cta-maps mt-1 inline-flex items-center justify-center w-full min-h-[44px] px-4 py-2.5 rounded-full border border-white/25 text-xs font-semibold no-underline">Lihat di Google Maps</a>
                 </div>
             </div>
         </div>
         <div class="relative border-t border-white/10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
                 <p class="m-0 text-xs text-slate-400 text-center sm:text-left">&copy; <span id="footerYear"></span> Denpasar Institute, Pusat Kajian Publik.</p>
-                <button type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="w-11 h-11 rounded-full bg-white text-slate-900 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors no-underline border-0 cursor-pointer" aria-label="Kembali ke atas"></button>
             </div>
         </div>
         <script>document.getElementById('footerYear').textContent = new Date().getFullYear();</script>

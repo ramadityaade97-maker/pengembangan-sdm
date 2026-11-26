@@ -27,9 +27,10 @@ class MakeInboxUser extends Command
 
     /**
      * Minimum the reset-password form also enforces, so a password set here
-     * cannot be one the form would later reject.
+     * cannot be one the form would later reject. Applied to the validator's
+     * default rule in AppServiceProvider, so the two cannot drift apart.
      */
-    private const MIN_LENGTH = 12;
+    public const MIN_LENGTH = 12;
 
     public function handle(): int
     {

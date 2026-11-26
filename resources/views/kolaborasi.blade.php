@@ -32,7 +32,7 @@
                     <p class="notice-aside">
                         Kalau ingin lebih cepat, Anda juga bisa langsung menulis ke
                         <a href="mailto:halo@denpasarinstitute.com">halo@denpasarinstitute.com</a>
-                        atau menelepon <a href="tel:+62218189896">+62 21 8189 896</a>.
+                        atau menelepon <a href="tel:087865309966">087865309966</a>.
                     </p>
                 </div>
             @else
@@ -163,7 +163,7 @@
                         </ul>
                         <p class="aside-contact">
                             Lebih suka bicara langsung?<br>
-                            <a href="tel:+62218189896">+62 21 8189 896</a><br>
+                            <a href="tel:087865309966">087865309966</a><br>
                             <a href="mailto:halo@denpasarinstitute.com">halo@denpasarinstitute.com</a>
                         </p>
                     </aside>

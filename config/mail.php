@@ -49,6 +49,26 @@ return [
             'local_domain' => env('MAIL_EHLO_DOMAIN', parse_url((string) env('APP_URL', 'http://localhost'), PHP_URL_HOST)),
         ],
 
+        // Gmail transport for the collaboration form at /kolaborasi only (see
+        // mail.collaboration below). The default mailer stays 'log', so the
+        // rest of the site keeps behaving exactly as before and a Gmail
+        // hiccup can only ever affect this one form.
+        'gmail' => [
+            'transport' => 'smtp',
+            'host' => 'smtp.gmail.com',
+            // Port 587 with no scheme resolves to 'smtp', and the mail is then
+            // upgraded with STARTTLS because auto_tls is on by default.
+            'port' => 587,
+            // Gmail refuses account passwords: this has to be a 16-character
+            // App Password from https://myaccount.google.com/apppasswords,
+            // which requires 2-Step Verification on the Google account.
+            'username' => env('GMAIL_USERNAME'),
+            'password' => env('GMAIL_PASSWORD'),
+            // Short enough that a dead connection cannot stall the public form
+            // for long. Sending failures are handled as non-fatal anyway.
+            'timeout' => 20,
+        ],
+
         'ses' => [
             'transport' => 'ses',
         ],
@@ -113,6 +133,25 @@ return [
     'from' => [
         'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
         'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
+    | Collaboration Form
+    |--------------------------------------------------------------------------
+    |
+    | Every submission from /kolaborasi is stored in the collaboration_requests
+    | table and, when a recipient is set below, also emailed as a copy through
+    | the mailer named here. Leaving the recipient empty switches the email off
+    | while the table keeps working as the destination of record, and pointing
+    | the mailer at 'log' or 'array' is a convenient dry run while the Gmail
+    | App Password is still being set up.
+    |
+    */
+
+    'collaboration' => [
+        'to' => env('KOLLABORASI_MAIL_TO'),
+        'mailer' => env('KOLLABORASI_MAILER', 'gmail'),
     ],
 
 ];

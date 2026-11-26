@@ -18,4 +18,11 @@ storage/framework/sessions/*
 storage/framework/views/*
 public/build
 public/hot
+
+# The local SQLite file is development data and is not tracked by git, so
+# .gitignore does not keep it out of an upload: the CLI sends the working
+# directory and only .vercelignore is consulted. The container creates and
+# migrates its own database on start.
+database/*.sqlite*
+
 tests

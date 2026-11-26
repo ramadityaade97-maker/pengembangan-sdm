@@ -92,7 +92,112 @@
                 </ol>
             @endif
 
+            <section class="inbox-settings" aria-labelledby="settings-heading">
+                <h2 id="settings-heading">Akun Anda</h2>
+                <p class="inbox-settings-lede">
+                    Masuk sebagai {{ auth()->user()->email }}. Mengganti kata sandi
+                    akan mengeluarkan akun ini dari sesi lain.
+                </p>
+
+                @if (session('status') === 'password-updated')
+                    <div class="notice notice-ok" role="status">
+                        <h2>Kata sandi diperbarui</h2>
+                        <p>Gunakan kata sandi baru saat masuk berikutnya.</p>
+                    </div>
+                @endif
+
+                @if ($errors->updatePassword->any())
+                    <div class="notice notice-error" role="alert">
+                        <h2>Kata sandi belum bisa disimpan</h2>
+                        <p>Periksa isian di bawah, lalu coba lagi.</p>
+                    </div>
+                @endif
+
+                <form method="POST" action="{{ route('password.update') }}" class="inbox-settings-form">
+                    @csrf
+                    @method('PUT')
+
+                    <div class="field">
+                        <label for="current_password">Kata sandi sekarang</label>
+                        <div class="password-wrap">
+                            <input
+                                type="password"
+                                id="current_password"
+                                name="current_password"
+                                required
+                                autocomplete="current-password"
+                                data-password-toggle
+                                @error('current_password') aria-invalid="true" aria-describedby="current_password-error" @enderror
+                            >
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-password-toggle-button
+                                aria-controls="current_password"
+                                aria-label="Tampilkan kata sandi"
+                            >Lihat</button>
+                        </div>
+                        @error('current_password')
+                            <p class="field-error" id="current_password-error">{{ $message }}</p>
+                        @enderror
+                    </div>
+
+                    <div class="field">
+                        <label for="new_password">Kata sandi baru</label>
+                        <div class="password-wrap">
+                            <input
+                                type="password"
+                                id="new_password"
+                                name="password"
+                                required
+                                autocomplete="new-password"
+                                data-password-toggle
+                                @error('password', 'updatePassword') aria-invalid="true" aria-describedby="new_password-error" @enderror
+                            >
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-password-toggle-button
+                                aria-controls="new_password"
+                                aria-label="Tampilkan kata sandi"
+                            >Lihat</button>
+                        </div>
+                        <p class="field-hint">Minimal {{ $minPasswordLength }} karakter.</p>
+                        @error('password', 'updatePassword')
+                            <p class="field-error" id="new_password-error">{{ $message }}</p>
+                        @enderror
+                    </div>
+
+                    <div class="field">
+                        <label for="new_password_confirmation">Ulangi kata sandi baru</label>
+                        <div class="password-wrap">
+                            <input
+                                type="password"
+                                id="new_password_confirmation"
+                                name="password_confirmation"
+                                required
+                                autocomplete="new-password"
+                                data-password-toggle
+                            >
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-password-toggle-button
+                                aria-controls="new_password_confirmation"
+                                aria-label="Tampilkan kata sandi"
+                            >Lihat</button>
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button type="submit" class="btn-primary">Simpan kata sandi baru</button>
+                    </div>
+                </form>
+            </section>
+
         </div>
     </main>
+
+    <script src="{{ asset('js/legacy.js') }}"></script>
 </body>
 </html>

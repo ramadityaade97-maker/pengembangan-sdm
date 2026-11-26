@@ -17,7 +17,7 @@ class CollaborationInboxTest extends TestCase
             'name' => 'Rina Wulandari',
             'organisation' => 'Dinas SDM Kota Denpasar',
             'email' => 'rina@contoh.go.id',
-            'phone' => '08123456789',
+            'phone' => '087865309966',
             'message' => 'Kami membutuhkan Diklat Jabatan untuk 40 aparatur.',
         ], $overrides));
     }

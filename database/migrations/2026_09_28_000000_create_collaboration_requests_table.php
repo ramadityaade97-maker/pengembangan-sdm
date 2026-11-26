@@ -7,10 +7,11 @@ use Illuminate\Support\Facades\Schema;
 /**
  * Submissions from the collaboration form on /kolaborasi.
  *
- * The site has no working mail transport (MAIL_MAILER=log), so this table is
- * the actual destination for a submission. Storing the row is the honest way to
- * make the form real: nothing on the confirmation page claims an email was sent
- * when no mail server is configured.
+ * The table is the destination of record: a submission is written here first
+ * and only then copied to the team's Gmail inbox through the dedicated 'gmail'
+ * mailer (mail.collaboration in config/mail.php). The row is what survives a
+ * mail failure, which is why the confirmation page can honestly say the
+ * submission was recorded without promising that an email went anywhere.
  */
 return new class extends Migration
 {

@@ -31,6 +31,11 @@
         <env name="DB_DATABASE" value=":memory:"/>
         <env name="DB_URL" value=""/>
         <env name="MAIL_MAILER" value="array"/>
+        <!-- The collaboration form has its own mailer; keep it on the array
+             transport so tests never open a socket to smtp.gmail.com, and fix
+             the recipient so assertions do not depend on a developer's .env. -->
+        <env name="KOLLABORASI_MAILER" value="array"/>
+        <env name="KOLLABORASI_MAIL_TO" value="tim@contoh.test"/>
         <env name="QUEUE_CONNECTION" value="sync"/>
         <env name="SESSION_DRIVER" value="array"/>
         <env name="PULSE_ENABLED" value="false"/>

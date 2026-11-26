@@ -30,7 +30,7 @@
                 <li><a href="/">Beranda</a></li>
                 <li><a href="/#tentang-kami">Tentang</a></li>
                 <li><a href="/#program">Program</a></li>
-                <li><a href="/#galeri">Galeri</a></li>
+                <li><a href="/#berita-terkini">Berita</a></li>
                 <li><a href="/kolaborasi">Ajukan Kolaborasi</a></li>
             </ul>
         </div>
@@ -52,7 +52,7 @@
             </div>
             <div class="footer-contact">
                 <img src="{{ asset('images/phone.svg') }}" alt="" aria-hidden="true" width="20" height="20" loading="lazy">
-                <a href="tel:+62218189896">(62) 21 8189 896</a>
+                <a href="https://wa.me/6287865309966?text=Halo%20Denpasar%20Institute%2C%20saya%20ingin%20menanyakan%20informasi%20lebih%20lanjut%20mengenai%20program%20dan%20layanan%20yang%20tersedia.%20Terima%20kasih." target="_blank" rel="noopener noreferrer">087865309966</a>
             </div>
             <div class="footer-contact">
                 <img src="{{ asset('images/email.svg') }}" alt="" aria-hidden="true" width="20" height="20" loading="lazy">
