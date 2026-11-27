@@ -57,7 +57,7 @@ selesai (3–5 menit).
 
 | Variabel | Nilai yang diminta |
 | --- | --- |
-| `APP_KEY` | `base64:UXGsHhrKl69PPD96h/AD7GKUGA6aJKQp/kJWY4SaQrU=` |
+| `APP_KEY` | Salin baris `APP_KEY=...` dari file `.env` project (atau jalankan `php artisan key:generate --show`) |
 | `INBOX_EMAIL` | `admin@denpasarinstitute.test` (ganti sesuai keinginan) |
 | `INBOX_PASSWORD` | `DenpasarInstitute2026` — **minimal 12 karakter** |
 
@@ -122,4 +122,4 @@ Render otomatis build ulang (auto deploy). Selesai — tidak perlu sentuh dashbo
 | CSS/gambar tidak muncul (abu-abu) | Pastikan `bootstrap/app.php` berisi `$middleware->trustProxies(at: '*');` dan `AppServiceProvider` memaksa `https` di production. |
 | Login ditolak | Kata sandi minimal **12 karakter**; cek `INBOX_EMAIL`/`INBOX_PASSWORD` di **Environment** dashboard. |
 | Error "No application encryption key" | `APP_KEY` belum diisi di Environment. |
-| Lupa nilai `APP_KEY` | Ambil ulang: `php artisan key:generate --show` (atau pakai nilai di Langkah 2). |
+| Lupa nilai `APP_KEY` | Ambil ulang: `php artisan key:generate --show` atau salin baris `APP_KEY=` dari file `.env`. |
