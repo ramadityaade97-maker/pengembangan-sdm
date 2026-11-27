@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use App\Console\Commands\MakeInboxUser;
+use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Validation\Rules\Password as PasswordRule;
 
@@ -21,6 +22,15 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        /* Di hosting (Render, dsb.) TLS diakhiri di depan aplikasi, jadi request
+           yang sampai ke container selalu HTTP. Memaksa skema https memastikan
+           asset() dan route() selalu menghasilkan URL https, sehingga tidak ada
+           aset yang diblokir browser sebagai mixed content. Di lokal
+           (APP_ENV=local) aturan ini tidak berlaku. */
+        if (config('app.env') === 'production') {
+            URL::forceScheme('https');
+        }
+
         /* The command that creates an inbox account asks for 12 characters, but
            the default rule Laravel ships with only asks for 8. Without this the
            two would disagree: a password set from the command line would be

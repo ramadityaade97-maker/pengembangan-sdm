@@ -1,0 +1,39 @@
+# Konfigurasi hosting gratis di Render untuk project laravelstudy.
+# Petunjuk pemakaian lengkap ada di DEPLOY.md.
+services:
+  - type: web
+    runtime: docker          # Laravel adalah PHP; Render memakai Dockerfile
+    name: laravelstudy
+    region: singapore        # wilayah paling dekat dengan Indonesia
+    plan: free               # 0.1 CPU / 512 MB — tanpa kartu kredit
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /up     # route health check bawaan Laravel
+    envVars:
+      # nginx pada Dockerfile mendengarkan port 80
+      - key: PORT
+        value: "80"
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: LOG_CHANNEL
+        value: stderr
+      # Diminta saat pemasangan Blueprint — isi dengan kunci di DEPLOY.md
+      - key: APP_KEY
+        sync: false
+      # Sesuai .env lokal: session, cache, dan queue tidak memakai database
+      - key: SESSION_DRIVER
+        value: file
+      - key: CACHE_STORE
+        value: file
+      - key: QUEUE_CONNECTION
+        value: sync
+      - key: DB_CONNECTION
+        value: sqlite
+      # Diminta saat pemasangan Blueprint — akun login /pengajuan
+      # (kata sandi minimal 12 karakter)
+      - key: INBOX_EMAIL
+        sync: false
+      - key: INBOX_PASSWORD
+        sync: false
