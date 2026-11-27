@@ -1,3 +1,13 @@
+# Denpasar Institute — Pusat Kajian Publik
+
+Website profile lembaga yang dibangun dengan **Laravel**.
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ramadityaade97-maker/pengembangan-sdm)
+
+> Hosting gratis di Render — klik tombol di atas, login dengan GitHub, isi 3
+> nilai (`APP_KEY`, `INBOX_EMAIL`, `INBOX_PASSWORD` — ada di [DEPLOY.md](DEPLOY.md)),
+> lalu tunggu build selesai. Panduan lengkap: [**DEPLOY.md**](DEPLOY.md)
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">

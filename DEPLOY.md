@@ -32,19 +32,34 @@ git push origin main
 
 ## Langkah 2 — Pasang Blueprint di Render
 
+**Cara termudah — sekali klik:**
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ramadityaade97-maker/pengembangan-sdm)
+
+Klik tombol di atas (atau di README repository), login ke Render, lalu ikuti
+alurnya. Render membaca `render.yaml` otomatis dan menanyakan **3 nilai** — isi
+sesuai tabel di bawah. Setelah itu klik **Apply / Deploy** dan tunggu build
+selesai (3–5 menit).
+
+<details>
+<summary><b>Cara manual</b> (kalau tombol di atas tidak dipakai)</summary>
+
 1. Login ke <https://dashboard.render.com>.
 2. Klik **New → Blueprint**.
 3. Hubungkan akun GitHub, lalu pilih repository
    **`ramadityaade97-maker/pengembangan-sdm`**.
-4. Render akan membaca `render.yaml` dan menanyakan **3 nilai** — isi sesuai tabel:
-
-   | Variabel | Nilai yang diminta |
-   | --- | --- |
-   | `APP_KEY` | `base64:UXGsHhrKl69PPD96h/AD7GKUGA6aJKQp/kJWY4SaQrU=` |
-   | `INBOX_EMAIL` | `admin@denpasarinstitute.test` (ganti sesuai keinginan) |
-   | `INBOX_PASSWORD` | `DenpasarInstitute2026` — **minimal 12 karakter** |
-
+4. Render akan membaca `render.yaml` dan menanyakan **3 nilai** — isi sesuai tabel di bawah.
 5. Klik **Apply**. Tunggu build selesai (biasanya 3–5 menit).
+
+</details>
+
+**3 nilai yang diminta:**
+
+| Variabel | Nilai yang diminta |
+| --- | --- |
+| `APP_KEY` | `base64:UXGsHhrKl69PPD96h/AD7GKUGA6aJKQp/kJWY4SaQrU=` |
+| `INBOX_EMAIL` | `admin@denpasarinstitute.test` (ganti sesuai keinginan) |
+| `INBOX_PASSWORD` | `DenpasarInstitute2026` — **minimal 12 karakter** |
 
 > Catatan: `APP_KEY` tidak ditulis ke repository supaya tidak bocor ke publik.
 > Repository ini bersifat **public**, jadi jangan pernah menaruh `.env` di dalamnya.
