@@ -2,11 +2,47 @@
 
 Website profile lembaga yang dibangun dengan **Laravel**.
 
+## Hosting gratis (GitHub Pages)
+
+**Link publik:** https://ramadityaade97-maker.github.io/pengembangan-sdm/
+
+Versi statis siap-hosting ada di folder [`docs/`](docs) dan bisa dibuka dari HP
+tanpa server menyala. Aktifkan sekali di GitHub:
+
+**Settings → Pages → Build and deployment → Source: Deploy from a branch →
+Branch: `main`, folder `/docs` → Save.**
+
+Formulir kolaborasi pada versi statis dikirim melalui FormSubmit ke
+`halo@denpasarinstitute.com`. Pada pengiriman pertama, buka email verifikasi dari
+FormSubmit agar pengajuan berikutnya masuk.
+
+### Memperbarui situs setelah isi diubah
+
+```powershell
+# Terminal 1: biarkan server lokal berjalan
+php artisan serve
+
+# Terminal 2: ekspor ulang HTML + aset ke folder docs/
+powershell -ExecutionPolicy Bypass -File scripts\export-static.ps1
+
+git add docs
+git commit -m "Perbarui situs statis"
+git push origin main
+```
+
+> Halaman login dan inbox `/pengajuan` tidak ikut diekspor karena membutuhkan
+> server PHP dan database. Keduanya tetap tersedia saat menjalankan project secara
+> lokal atau memakai hosting Laravel seperti Render.
+
+## Alternatif: Render (aplikasi Laravel penuh)
+
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/ramadityaade97-maker/pengembangan-sdm)
 
-> Hosting gratis di Render — klik tombol di atas, login dengan GitHub, isi 3
-> nilai (`APP_KEY`, `INBOX_EMAIL`, `INBOX_PASSWORD` — ada di [DEPLOY.md](DEPLOY.md)),
-> lalu tunggu build selesai. Panduan lengkap: [**DEPLOY.md**](DEPLOY.md)
+Render menjalankan aplikasi Laravel lengkap (termasuk formulir dan inbox), tetapi
+sebagian akun diminta menambahkan kartu untuk verifikasi pembayaran. Jika tidak
+ingin menambahkan kartu, gunakan GitHub Pages di atas.
+
+> Panduan Render lengkap: [**DEPLOY.md**](DEPLOY.md)
 
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 

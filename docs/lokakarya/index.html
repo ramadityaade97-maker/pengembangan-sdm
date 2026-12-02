@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokakarya SDM | Denpasar Institute</title>
+    <meta name="description" content="Program lokakarya SDM Denpasar Institute untuk meningkatkan keterampilan dan keahlian SDM dalam organisasi.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://ramadityaade97-maker.github.io/pengembangan-sdm/css/app.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config={corePlugins:{preflight:false},theme:{extend:{fontFamily:{sans:['Poppins','sans-serif']}}}}</script>
+    <style>
+      html{scroll-behavior:smooth}
+      body{margin:0;background:#f8fafc;font-family:'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif}
+      /* preflight is off in the Tailwind config above, so restore the box model
+         by hand instead of switching preflight back on, which would reset the
+         margin and font sizing that app.css already sets. */
+      *,*::before,*::after{box-sizing:border-box}
+    </style>
+</head>
+<body class="antialiased">
+
+<!-- NAV: same classes and markup as sop.blade.php, written inline because this
+     page no longer loads the legacy partials. Kept byte-identical apart from
+     the active link, so the two pages do not drift apart visually. -->
+<nav id="navbar" class="elegant-nav">
+    <div class="elegant-nav-inner">
+        <a href="/pengembangan-sdm/" class="nav-brand">
+            <span class="nav-logo-wrap"><img src="https://ramadityaade97-maker.github.io/pengembangan-sdm/images/logoDI.png" alt="Denpasar Institute" class="nav-logo"></span>
+            <span class="nav-brand-text">
+                <span class="nav-brand-title">Denpasar Institute</span>
+                <span class="nav-brand-sub">PUSAT KAJIAN PUBLIK · SEJAK 2017</span>
+            </span>
+        </a>
+        <div class="nav-links-pill" id="navLinksPill">
+            <a href="/pengembangan-sdm/" class="nav-link" data-label="Beranda">Beranda</a>
+            <a href="/pengembangan-sdm/#tentang-kami" class="nav-link" data-label="Tentang">Tentang</a>
+            <a href="/pengembangan-sdm/#berita-terkini" class="nav-link" data-label="Berita">Berita</a>
+            <a href="/pengembangan-sdm/#program" class="nav-link active" data-label="Program">Program</a>
+            <a href="/pengembangan-sdm/kolaborasi" class="nav-link" data-label="Kolaborasi">Kolaborasi</a>
+        </div>
+        <div class="nav-actions">
+            <a href="/pengembangan-sdm/kolaborasi" class="nav-cta-elegant"><span>Hubungi Kami</span><span class="nav-cta-arrow">↗</span></a>
+            <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+            </button>
+        </div>
+    </div>
+    <div id="navMobile" class="nav-mobile">
+        <a href="/pengembangan-sdm/" class="nav-mobile-link">Beranda</a>
+        <a href="/pengembangan-sdm/#tentang-kami" class="nav-mobile-link">Tentang</a>
+        <a href="/pengembangan-sdm/#berita-terkini" class="nav-mobile-link">Berita</a>
+        <a href="/pengembangan-sdm/#program" class="nav-mobile-link active">Program</a>
+        <a href="/pengembangan-sdm/kolaborasi" class="nav-mobile-link">Kolaborasi</a>
+        <a href="/pengembangan-sdm/kolaborasi" class="nav-mobile-cta">Hubungi Kami ↗</a>
+    </div>
+</nav>
+
+<!-- ===== HERO =====
+     Same dark treatment as sop.blade.php. The photo sits in the right column
+     rather than behind the text, so the headline never competes with it and no
+     scrim is needed to keep the text readable. -->
+<section class="relative overflow-hidden bg-[#020617]">
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28 pb-10 sm:pb-12">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <div class="lg:col-span-7">
+                <nav aria-label="Remah roti" class="flex flex-wrap items-center gap-2 text-[12px]">
+                    <a href="/pengembangan-sdm/" class="text-slate-300 hover:text-white no-underline">Beranda</a>
+                    <span class="text-slate-400">/</span>
+                    <a href="/pengembangan-sdm/#program" class="text-slate-300 hover:text-white no-underline">Program</a>
+                    <span class="text-slate-400">/</span>
+                    <span class="text-white">Lokakarya SDM</span>
+                </nav>
+
+                <h1 class="m-0 mt-6 display-type display-type-xl text-white">
+                    <span class="block">Lokakarya</span>
+                    <span class="block display-accent">SDM</span>
+                </h1>
+
+                <div class="mt-6 w-20 h-[3px] bg-[#60A5FA]"></div>
+
+                <p class="m-0 mt-6 text-slate-300 text-sm sm:text-[15px] leading-relaxed max-w-xl">
+                    Pengembangan SDM by Denpasar Institute merupakan salah satu wujud
+                    <span class="text-white font-medium">kolaborasi dengan clients and partners</span>
+                    dalam membentuk SDM yang berkualitas.
+                </p>
+
+                <p class="m-0 mt-4 text-slate-400 text-sm leading-relaxed max-w-xl">
+                    Bidang, lokasi, dan materi disesuaikan dengan kebutuhan yang ada di
+                    instansi, sehingga peserta dapat langsung menerapkan isi lokakarya
+                    pada pekerjaannya.
+                </p>
+
+                <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+                    <a href="/pengembangan-sdm/kolaborasi" class="inline-flex items-center px-6 py-3 rounded-full bg-white text-slate-900 text-sm font-bold shadow-[0_10px_30px_rgba(0,0,0,.25)] no-underline hover:bg-slate-100 transition-colors">Konsultasi lokakarya</a>
+                    <a href="#manfaat" class="text-sm font-semibold text-slate-300 no-underline hover:text-white transition-colors">Lihat manfaat</a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5">
+                <figure class="m-0">
+                    <img src="https://ramadityaade97-maker.github.io/pengembangan-sdm/images/hero-6.png" alt="Peserta lokakarya berdiskusi di sekitar meja kerja" class="w-full h-56 sm:h-72 lg:h-80 object-cover rounded-2xl">
+                    <figcaption class="m-0 mt-3 text-xs text-slate-400 leading-relaxed">
+                        Sesi lokakarya disesuaikan dengan bidang kerja peserta,
+                        bukan modul yang sama untuk semua instansi.
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TUJUAN =====
+     Two columns: the argument on the left, the supporting statement on the right.
+     This page does not repeat the section shape used on sop.blade.php. -->
+<section class="relative bg-[#f8fafc] border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12">
+            <div class="lg:col-span-6">
+                <p class="m-0 text-[11px] font-bold tracking-[0.08em] uppercase text-blue-600">Tujuan kolaborasi</p>
+                <h2 class="m-0 mt-3 text-slate-900 font-bold text-[22px] sm:text-[26px] leading-tight">
+                    Untuk melahirkan perubahan sikap pegawai yang positif
+                </h2>
+            </div>
+            <div class="lg:col-span-6">
+                <p class="m-0 text-slate-600 text-sm leading-relaxed">
+                    Denpasar Institute sebagai Lembaga Riset dan Pengembangan SDM terus berkolaborasi dengan lembaga pemerintah dan lembaga swasta untuk meningkatkan keterampilan dan keahlian SDM dalam organisasi tersebut.
+                </p>
+                <p class="m-0 mt-4 text-slate-600 text-sm leading-relaxed">
+                    Secara garis besar, tujuan pengembangan SDM by Denpasar Institute adalah untuk
+                    meningkatkan kualitas para pekerja melalui program pendidikan dan pelatihan demi
+                    kemajuan perusahaan atau lembaga mitra.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== MANFAAT =====
+     A hairline-separated two-column list, not six identical cards. Each row can
+     be pointed at on its own when a client asks about one specific benefit. -->
+<section id="manfaat" class="relative bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+        <div class="max-w-3xl">
+            <p class="m-0 text-[11px] font-bold tracking-[0.08em] uppercase text-blue-600">Manfaat lokakarya</p>
+            <h2 class="m-0 mt-2 text-slate-900 font-bold text-[22px] sm:text-[26px] leading-tight">
+                Enam hasil yang bisa ditanyakan ke peserta
+            </h2>
+        </div>
+
+        <ol class="m-0 mt-8 p-0 list-none grid sm:grid-cols-2 gap-x-10 sm:gap-x-14">
+            <li class="py-4 border-t border-slate-200 flex gap-5">
+                <span class="text-xs font-bold text-blue-600 pt-1 w-7 shrink-0">01</span>
+                <span class="text-sm text-slate-600 leading-relaxed">Meningkatkan produktivitas pegawai dalam bekerja</span>
+            </li>
+            <li class="py-4 border-t border-slate-200 flex gap-5">
+                <span class="text-xs font-bold text-blue-600 pt-1 w-7 shrink-0">02</span>
+                <span class="text-sm text-slate-600 leading-relaxed">Mengurangi konflik internal perusahaan</span>
+            </li>
+            <li class="py-4 border-t border-slate-200 flex gap-5">
+                <span class="text-xs font-bold text-blue-600 pt-1 w-7 shrink-0">03</span>
+                <span class="text-sm text-slate-600 leading-relaxed">Meningkatkan efektifitas dan efisiensi pekerjaan</span>
+            </li>
+            <li class="py-4 border-t border-slate-200 flex gap-5">
+                <span class="text-xs font-bold text-blue-600 pt-1 w-7 shrink-0">04</span>
+                <span class="text-sm text-slate-600 leading-relaxed">Meningkatkan sikap kepemimpinan</span>
+            </li>
+            <li class="py-4 border-t border-slate-200 flex gap-5">
+                <span class="text-xs font-bold text-blue-600 pt-1 w-7 shrink-0">05</span>
+                <span class="text-sm text-slate-600 leading-relaxed">Memberikan tingkat pelayanan yang baik kepada konsumen</span>
+            </li>
+            <li class="py-4 border-t border-slate-200 flex gap-5">
+                <span class="text-xs font-bold text-blue-600 pt-1 w-7 shrink-0">06</span>
+                <span class="text-sm text-slate-600 leading-relaxed">Menciptakan moral yang baik bagi pegawai</span>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- ===== BIDANG KERJASAMA =====
+     Two labelled groups, each with its own rule. Academic and non academic are
+     kept apart so they never read as one merged list of twelve items. -->
+<section id="bidang" class="relative bg-[#f8fafc] border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12">
+            <div class="lg:col-span-4">
+                <p class="m-0 text-[11px] font-bold tracking-[0.08em] uppercase text-blue-600">Bidang kerjasama</p>
+                <h2 class="m-0 mt-2 text-slate-900 font-bold text-[22px] sm:text-[26px] leading-tight">
+                    Denpasar Institute siap menyelenggarakan lokakarya di bidang berikut
+                </h2>
+            </div>
+
+            <div class="lg:col-span-8 space-y-8">
+                <div>
+                    <h3 class="m-0 flex items-center gap-3 font-bold text-slate-900 text-[15px]">
+                        <span class="w-6 h-[2px] bg-blue-600 inline-block shrink-0"></span>
+                        Bidang akademik
+                    </h3>
+                    <ul class="m-0 mt-5 p-0 list-none grid sm:grid-cols-2 gap-x-8 gap-y-3">
+                        <li class="text-sm text-slate-600 border-l-2 border-slate-200 pl-4 py-0.5">Teknik Mengajar</li>
+                        <li class="text-sm text-slate-600 border-l-2 border-slate-200 pl-4 py-0.5">Teknik Penulisan Proposal Penelitian</li>
+                        <li class="text-sm text-slate-600 border-l-2 border-slate-200 pl-4 py-0.5">Teknik Penulisan Karya Ilmiah</li>
+                        <li class="text-sm text-slate-600 border-l-2 border-slate-200 pl-4 py-0.5">Teknik Penulisan Buku Ajar</li>
+                    </ul>
+                    <p class="m-0 mt-5 text-sm text-slate-500 leading-relaxed">
+                        Dan teknik lainnya sesuai kebutuhan clients and partners.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="m-0 flex items-center gap-3 font-bold text-slate-900 text-[15px]">
+                        <span class="w-6 h-[2px] bg-blue-600 inline-block shrink-0"></span>
+                        Bidang non akademik
+                    </h3>
+                    <ul class="m-0 mt-5 p-0 list-none grid sm:grid-cols-2 gap-x-8 gap-y-3">
+                        <li class="text-sm text-slate-600 border-l-2 border-slate-200 pl-4 py-0.5">Statistik untuk Perusahaan</li>
+                        <li class="text-sm text-slate-600 border-l-2 border-slate-200 pl-4 py-0.5">Statistik untuk Marketing Perusahaan</li>
+                        <li class="text-sm text-slate-600 border-l-2 border-slate-200 pl-4 py-0.5">Capacity Building</li>
+                        <li class="text-sm text-slate-600 border-l-2 border-slate-200 pl-4 py-0.5">Marketing Digital</li>
+                    </ul>
+                    <p class="m-0 mt-5 text-sm text-slate-500 leading-relaxed">
+                        Dan kegiatan non akademik lainnya sesuai kesepakatan kerja sama.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA =====
+     Dark, to close the page the way the hero opened it. -->
+<section id="kontak-lokakarya" class="relative overflow-hidden bg-[#020617]">
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-7">
+                <p class="m-0 text-[11px] font-bold tracking-[0.08em] uppercase text-blue-300">Hubungi kami</p>
+                <h2 class="m-0 mt-3 text-white font-bold text-[22px] sm:text-[26px] leading-tight">
+                    Ceritakan bidang kerja yang paling perlu perhatian
+                </h2>
+                <p class="m-0 mt-4 text-slate-300 text-sm leading-relaxed max-w-xl">
+                    Hubungi kami untuk program kerjasama bidang seminar dan lokakarya SDM untuk lembaga Anda.
+                </p>
+                <a href="mailto:halo@denpasarinstitute.com" class="mt-6 inline-flex items-center px-6 py-3 rounded-full bg-white text-slate-900 text-sm font-bold shadow-[0_10px_30px_rgba(0,0,0,.25)] no-underline hover:bg-slate-100 transition-colors">Konsultasi lokakarya</a>
+            </div>
+            <div class="lg:col-span-5">
+                <ul class="m-0 p-0 list-none space-y-3">
+                    <li>
+                        <a href="mailto:halo@denpasarinstitute.com" class="flex items-center justify-between gap-4 rounded-xl bg-white/[0.06] border border-white/10 px-4 py-3 no-underline hover:bg-white/[0.12] transition-colors">
+                            <span class="text-white text-sm font-medium">halo@denpasarinstitute.com</span>
+                            <span class="text-slate-300 text-xs">Email</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="tel:087865309966" class="flex items-center justify-between gap-4 rounded-xl bg-white/[0.06] border border-white/10 px-4 py-3 no-underline hover:bg-white/[0.12] transition-colors">
+                            <span class="text-white text-sm font-medium">087865309966</span>
+                            <span class="text-slate-300 text-xs">Telepon</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://maps.google.com/?q=Jl.+Genetri+IV+Tonja+Denpasar" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-4 rounded-xl bg-white/[0.06] border border-white/10 px-4 py-3 no-underline hover:bg-white/[0.12] transition-colors">
+                            <span class="text-white text-sm font-medium">Jl. Genetri IV, Tonja, Denpasar, Bali</span>
+                            <span class="text-slate-300 text-xs">Peta</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER: same structure as sop.blade.php, with all eight programs listed so
+     a reader landing here can reach the others. -->
+<section class="relative overflow-hidden bg-[#020617] border-t border-white/10">
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-6">
+        <div class="lg:col-span-5">
+            <div class="flex items-center gap-3">
+                <div class="w-[52px] h-[52px] rounded-2xl bg-white flex items-center justify-center shadow-[0_8px_28px_rgba(37,99,235,.35)] shrink-0"><img src="https://ramadityaade97-maker.github.io/pengembangan-sdm/images/logoDI.png" alt="" class="w-9 h-9 object-contain"></div>
+                <div>
+                    <h3 class="m-0 text-white font-bold tracking-tight text-[15px] leading-none">DENPASAR INSTITUTE</h3>
+                    <p class="m-0 mt-1 inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.08em] uppercase" style="color:#8FC0F7">Pusat Kajian Publik - Sejak 2017</p>
+                </div>
+            </div>
+            <p class="m-0 mt-4 text-slate-300 text-sm leading-relaxed max-w-md">Lembaga riset independen yang menghasilkan penelitian dan analisis kebijakan publik untuk mendukung pembangunan Indonesia yang berkelanjutan, berbasis data &amp; kolaborasi.</p>
+            <div class="mt-5 flex gap-2.5">
+                <a href="mailto:halo@denpasarinstitute.com" aria-label="Email" class="w-11 h-11 rounded-full bg-white/10 border border-white/15 flex items-center justify-center"><img src="https://ramadityaade97-maker.github.io/pengembangan-sdm/images/email.svg" alt="" aria-hidden="true" class="w-4 h-4 brightness-0 invert opacity-90"></a>
+                <a href="https://wa.me/6287865309966?text=Halo%20Denpasar%20Institute%2C%20saya%20ingin%20menanyakan%20informasi%20lebih%20lanjut%20mengenai%20program%20dan%20layanan%20yang%20tersedia.%20Terima%20kasih." aria-label="WhatsApp" target="_blank" rel="noopener noreferrer" class="w-11 h-11 rounded-full bg-white/10 border border-white/15 flex items-center justify-center"><img src="https://ramadityaade97-maker.github.io/pengembangan-sdm/images/phone.svg" alt="" aria-hidden="true" class="w-4 h-4 brightness-0 invert opacity-90"></a>
+            </div>
+        </div>
+        <div class="lg:col-span-2 lg:pl-4">
+            <h2 class="m-0 mb-4 text-white font-bold text-sm tracking-wide">Navigasi</h2>
+            <nav class="flex flex-col gap-2.5">
+                <a href="/pengembangan-sdm/" class="text-slate-300 text-sm no-underline hover:text-white">Beranda</a>
+                <a href="/pengembangan-sdm/#tentang-kami" class="text-slate-300 text-sm no-underline hover:text-white">Tentang</a>
+                <a href="/pengembangan-sdm/#berita-terkini" class="text-slate-300 text-sm no-underline hover:text-white">Berita</a>
+                <a href="/pengembangan-sdm/#program" class="text-slate-300 text-sm no-underline hover:text-white">Program Kami</a>
+                <a href="/pengembangan-sdm/kolaborasi" class="text-slate-300 text-sm no-underline hover:text-white">Ajukan Kolaborasi</a>
+            </nav>
+        </div>
+        <div class="lg:col-span-2">
+            <h2 class="m-0 mb-4 text-white font-bold text-sm tracking-wide">Program</h2>
+            <div class="flex flex-col gap-2 text-sm">
+                <a href="/pengembangan-sdm/sop" class="text-white font-semibold no-underline">Lokakarya SDM</a>
+                <a href="/pengembangan-sdm/interview" class="text-slate-300 no-underline hover:text-white">Interview Coaching</a>
+                <a href="/pengembangan-sdm/diklat" class="text-slate-300 no-underline hover:text-white">Diklat Jabatan</a>
+                <a href="/pengembangan-sdm/training" class="text-slate-300 no-underline hover:text-white">In House Training</a>
+            </div>
+        </div>
+        <div class="lg:col-span-3">
+            <h2 class="m-0 mb-4 text-white font-bold text-sm tracking-wide">Kontak Kami</h2>
+            <div class="flex flex-col gap-3">
+                <div class="flex items-center gap-3 p-3 rounded-xl bg-white/[0.06] border border-white/10"><div class="w-9 h-9 rounded-lg bg-white flex items-center justify-center shrink-0"><img src="https://ramadityaade97-maker.github.io/pengembangan-sdm/images/location.svg" alt="" class="w-4 h-4" style="filter: invert(28%) sepia(98%) saturate(2200%) hue-rotate(210deg);"></div><div><p class="m-0 text-[11px] font-semibold tracking-[0.08em] uppercase text-slate-300 leading-none">Alamat</p><p class="m-0 mt-1 text-sm font-medium text-white leading-tight">Jl. Genetri IV, Tonja - Denpasar, Bali</p></div></div>
+                <div class="flex items-center gap-3 p-3 rounded-xl bg-white/[0.06] border border-white/10"><div class="w-9 h-9 rounded-lg bg-white flex items-center justify-center shrink-0"><img src="https://ramadityaade97-maker.github.io/pengembangan-sdm/images/phone.svg" alt="" class="w-4 h-4" style="filter: invert(28%) sepia(98%) saturate(2200%) hue-rotate(210deg);"></div><div><p class="m-0 text-[11px] font-semibold tracking-[0.08em] uppercase text-slate-300 leading-none">WhatsApp</p><a href="https://wa.me/6287865309966?text=Halo%20Denpasar%20Institute%2C%20saya%20ingin%20menanyakan%20informasi%20lebih%20lanjut%20mengenai%20program%20dan%20layanan%20yang%20tersedia.%20Terima%20kasih." target="_blank" rel="noopener noreferrer" class="m-0 mt-1 inline-block text-sm font-medium text-white leading-tight">087865309966</a></div></div>
+                <div class="flex items-center gap-3 p-3 rounded-xl bg-white/[0.06] border border-white/10"><div class="w-9 h-9 rounded-lg bg-white flex items-center justify-center shrink-0"><img src="https://ramadityaade97-maker.github.io/pengembangan-sdm/images/email.svg" alt="" class="w-4 h-4" style="filter: invert(28%) sepia(98%) saturate(2200%) hue-rotate(210deg);"></div><div><p class="m-0 text-[11px] font-semibold tracking-[0.08em] uppercase text-slate-300 leading-none">Email</p><p class="m-0 mt-1 text-sm font-medium text-white leading-tight">halo@denpasarinstitute.com</p></div></div>
+            </div>
+        </div>
+    </div>
+    <div class="relative border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <p class="m-0 text-xs text-slate-400 text-center sm:text-left">&copy; <span id="footerYear"></span> Denpasar Institute &middot; Pusat Kajian Publik. All rights reserved.</p>
+        </div>
+    </div>
+</section>
+
+<script>
+document.getElementById('footerYear').textContent=new Date().getFullYear();
+const navbar=document.getElementById('navbar');
+const toggle=document.getElementById('navToggle');
+const mobile=document.getElementById('navMobile');
+if(toggle&&mobile){
+  toggle.addEventListener('click',()=>{const o=mobile.classList.toggle('open');toggle.setAttribute('aria-expanded',o?'true':'false');document.body.style.overflow=o?'hidden':'';});
+  mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mobile.classList.remove('open');toggle.setAttribute('aria-expanded','false');document.body.style.overflow='';}));
+  document.addEventListener('click',e=>{if(!navbar.contains(e.target)&&mobile.classList.contains('open')){mobile.classList.remove('open');toggle.setAttribute('aria-expanded','false');document.body.style.overflow='';}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mobile.classList.contains('open')){mobile.classList.remove('open');toggle.setAttribute('aria-expanded','false');document.body.style.overflow='';toggle.focus();}});
+}
+window.addEventListener('scroll',()=>{if(!navbar)return;if(window.scrollY>12)navbar.classList.add('scrolled');else navbar.classList.remove('scrolled');},{passive:true});
+</script>
+</body>
+</html>
