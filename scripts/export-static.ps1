@@ -60,7 +60,7 @@ try {
             # Formulir statis tidak punya server Laravel. FormSubmit mengirim
             # isian ke email lembaga tanpa perlu backend atau database.
             $formReplacement = @"
-<form method="POST" action="https://formsubmit.co/$formRecipient" novalidate>
+<form method="POST" action="https://formsubmit.co/$formRecipient">
                             <input type="hidden" name="_subject" value="Pengajuan Kolaborasi - Denpasar Institute">
                             <input type="hidden" name="_template" value="table">
                             <input type="hidden" name="_next" value="$baseUrl/kolaborasi-terkirim/">
