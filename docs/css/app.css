@@ -665,6 +665,13 @@ html {
     border-top: 1px solid rgba(226,232,240,0.9);
     background: rgba(255,255,255,0.98);
     border-radius: 0 0 22px 22px;
+    /* Keep every item reachable on short/landscape screens instead of
+       letting the drawer run past the viewport. */
+    max-height: calc(100vh - 96px);
+    max-height: calc(100dvh - 96px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    box-shadow: 0 18px 40px rgba(15,23,42,0.12);
 }
 .nav-mobile.open{ display:flex; }
 .nav-mobile-link{
@@ -2731,6 +2738,15 @@ a::after, a::before { text-decoration: none !important; }
 .elegant-nav .nav-link:hover{ color:#1e293b !important; }
 .elegant-nav .nav-link.active:hover{ color:#ffffff !important; }
 .elegant-nav .nav-brand, .elegant-nav .nav-brand-title{ color:#0f172a !important; }
+/* Same exception for the mobile drawer. Without this the global white anchor
+   rule above paints every drawer link white on the white panel, so opening the
+   hamburger looked like only the navbar appeared. */
+.elegant-nav .nav-mobile-link{ color:#334155 !important; }
+.elegant-nav .nav-mobile-link:hover{ color:#0f172a !important; }
+.elegant-nav .nav-mobile-link.active,
+.elegant-nav .nav-mobile-link.active:hover{ color:#ffffff !important; }
+.elegant-nav .nav-mobile-cta,
+.elegant-nav .nav-mobile-cta:hover{ color:#ffffff !important; }
 /* Kartu/content di latar terang — kembalikan agar tetap terbaca */
 .program-card a, .gallery-card a, .bg-white a,
 [class*="bg-white"] a, .rounded-2xl.bg-white a { color:#0f172a !important; }

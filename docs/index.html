@@ -685,34 +685,58 @@
             </div>
         </div>
 
-        <!-- Visi & Misi: one light, one dark, sharing a baseline so the pair
-             reads as a single spread instead of two stacked cards. -->
-        <div class="mt-16 grid md:grid-cols-2">
+        <!-- Visi & Misi: two deliberately distinct cards. Each gets its own
+             radius, accent, and header treatment so the pair reads as two
+             ideas side by side instead of one continuous panel. -->
+        <div class="mt-16 grid md:grid-cols-2 gap-6 lg:gap-8">
 
-            <div class="bg-white border border-[#E7E3DA] border-b-0 md:border-b md:border-r-0 rounded-t-lg md:rounded-l-lg md:rounded-tr-none p-7 sm:p-8">
-                <h3 class="about-num text-center text-[24px] sm:text-[28px] leading-tight text-[#0A62F0] m-0">Visi</h3>
-                <p class="about-display mt-4 text-[19px] sm:text-[21px] leading-[1.45] text-slate-800 m-0">
+            <div class="relative overflow-hidden bg-white border border-[#E7E3DA] rounded-2xl p-7 sm:p-8 shadow-[0_1px_3px_rgba(15,23,42,.05)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(15,23,42,.10)]">
+                <span class="absolute inset-x-0 top-0 h-1 bg-[#0A62F0]" aria-hidden="true"></span>
+                <div class="flex items-start justify-between gap-4">
+                    <div>
+                        <p class="m-0 text-[11px] font-semibold tracking-[0.14em] uppercase text-[#0A62F0]">Arah jangka panjang</p>
+                        <h3 class="about-num mt-1 text-[26px] sm:text-[30px] leading-tight text-slate-900 m-0">Visi</h3>
+                    </div>
+                    <span class="w-11 h-11 rounded-xl bg-[#0A62F0]/10 text-[#0A62F0] flex items-center justify-center shrink-0" aria-hidden="true">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                            <circle cx="12" cy="12" r="3" stroke-width="1.8"/>
+                        </svg>
+                    </span>
+                </div>
+                <p class="about-display mt-5 text-[19px] sm:text-[21px] leading-[1.5] text-slate-700 m-0" style="line-height:1.5">
                     Menjadi mitra pengembangan SDM yang kompeten dan berdaya saing, sehingga
                     individu dan organisasi mampu bekerja di era digital.
                 </p>
             </div>
 
-            <div class="bg-slate-900 rounded-b-lg md:rounded-r-lg md:rounded-l-none p-7 sm:p-8 text-white">
-                <h3 class="about-num text-center text-[24px] sm:text-[28px] leading-tight text-blue-300 m-0">Misi</h3>
-                <ol class="mt-4 list-none p-0 m-0 space-y-3">
-                    <li class="flex items-baseline gap-4">
+            <div class="relative overflow-hidden bg-slate-900 rounded-2xl p-7 sm:p-8 text-white shadow-[0_10px_30px_rgba(15,23,42,.18)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_45px_rgba(15,23,42,.28)]">
+                <span class="absolute -right-12 -top-12 w-44 h-44 rounded-full bg-[#0A62F0]/25 blur-3xl pointer-events-none" aria-hidden="true"></span>
+                <div class="relative flex items-start justify-between gap-4">
+                    <div>
+                        <p class="m-0 text-[11px] font-semibold tracking-[0.14em] uppercase text-blue-300">Langkah strategis</p>
+                        <h3 class="about-num mt-1 text-[26px] sm:text-[30px] leading-tight text-white m-0">Misi</h3>
+                    </div>
+                    <span class="w-11 h-11 rounded-xl bg-white/10 text-blue-200 flex items-center justify-center shrink-0" aria-hidden="true">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+                        </svg>
+                    </span>
+                </div>
+                <ol class="relative mt-5 list-none p-0 m-0">
+                    <li class="flex items-baseline gap-4 py-3 border-t border-white/10 first:border-t-0 first:pt-1">
                         <span class="about-num text-[12px] text-blue-300/70 w-5 shrink-0" aria-hidden="true">01</span>
                         <span class="text-[15px] leading-snug text-slate-200">Pelatihan yang disusun bersama pemberi kerja</span>
                     </li>
-                    <li class="flex items-baseline gap-4">
+                    <li class="flex items-baseline gap-4 py-3 border-t border-white/10">
                         <span class="about-num text-[12px] text-blue-300/70 w-5 shrink-0" aria-hidden="true">02</span>
                         <span class="text-[15px] leading-snug text-slate-200">Penguatan karakter dan etika profesi</span>
                     </li>
-                    <li class="flex items-baseline gap-4">
+                    <li class="flex items-baseline gap-4 py-3 border-t border-white/10">
                         <span class="about-num text-[12px] text-blue-300/70 w-5 shrink-0" aria-hidden="true">03</span>
                         <span class="text-[15px] leading-snug text-slate-200">Pengembangan kepemimpinan dan kolaborasi</span>
                     </li>
-                    <li class="flex items-baseline gap-4">
+                    <li class="flex items-baseline gap-4 py-3 border-t border-white/10">
                         <span class="about-num text-[12px] text-blue-300/70 w-5 shrink-0" aria-hidden="true">04</span>
                         <span class="text-[15px] leading-snug text-slate-200">Peningkatan produktivitas kerja</span>
                     </li>
