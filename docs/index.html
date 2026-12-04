@@ -2165,6 +2165,11 @@ document.addEventListener('DOMContentLoaded', function() {
             .footer-contact-row{ transition: background .15s ease, border-color .15s ease; }
             .footer-contact-row:hover{ background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.16); }
 
+            /* The email address is one long token. At the lg breakpoint the
+               Kontak column is only about 220px wide, so give the address room
+               to wrap instead of spilling past the card edge. */
+            .section-4 .footer-contact-row a { overflow-wrap: anywhere; }
+
             /* "Tentang Kami" used to be a ghost pill sitting next to a solid
                white button, so it read as an afterthought and was hidden below
                sm. It now leads the row: brand gradient, its own glow, an arrow
@@ -2249,8 +2254,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 </div>
             </div>
         </div>
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-6">
-            <div class="md:col-span-12 lg:col-span-5">
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 grid grid-cols-2 md:grid-cols-12 gap-x-5 gap-y-8 lg:gap-6">
+            <div class="col-span-2 md:col-span-12 lg:col-span-5">
                 <div class="flex items-center gap-3">
                     <div class="w-[52px] h-[52px] rounded-lg bg-white flex items-center justify-center shrink-0">
                         <img class="!w-9 !h-9 object-contain" src="https://ramadityaade97-maker.github.io/pengembangan-sdm/images/logoDI.png" alt="Logo Denpasar Institute">
@@ -2289,7 +2294,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <a href="/pengembangan-sdm/tailor" class="footer-link text-slate-300 text-sm no-underline">Tailor-Made</a>
                 </div>
             </div>
-            <div class="md:col-span-5 lg:col-span-3">
+            <div class="col-span-2 md:col-span-5 lg:col-span-3">
                 <h2 class="m-0 mb-4 max-md:flex max-md:items-center text-white font-semibold text-sm">Kontak</h2>
                 <div class="flex flex-col gap-3">
                     <div class="footer-contact-row flex items-start gap-3 p-3 border border-white/10">
