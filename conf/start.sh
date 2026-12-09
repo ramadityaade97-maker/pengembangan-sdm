@@ -3,7 +3,7 @@
 set -e
 
 # Jalankan skrip deploy terurut berdasarkan nama file (00-, 01-, dst.)
-for script in /var/www/html/scripts/*; do
+for script in /var/www/html/scripts/*.sh; do
   if [ -f "$script" ]; then
     bash "$script"
   fi
