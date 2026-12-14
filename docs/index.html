@@ -25,6 +25,42 @@
             }
         };
     </script>
+    <style>
+        /* Mobile/tablet: setiap section mengisi minimal satu layar penuh. */
+        body > section {
+            min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Laptop/desktop: tiap section dipaksa persis 100vh. Padding atas
+           menyediakan ruang untuk navbar yang mengambang. Isi yang lebih
+           tinggi dari frame dikecilkan oleh skrip .section-fit di akhir
+           halaman, jadi tidak ada konten yang terpotong. */
+        @media (min-width: 1024px) {
+            body > section {
+                height: 100vh;
+                min-height: 0;
+                overflow: hidden;
+                padding-top: 96px !important;
+                padding-bottom: 24px !important;
+            }
+            body > section.section-1 {
+                padding-top: 24px !important;
+                padding-bottom: 16px !important;
+            }
+            body > section.section-4 {
+                padding-top: 96px !important;
+                padding-bottom: 24px !important;
+            }
+            .section-fit {
+                width: 100%;
+                transform-origin: center center;
+            }
+        }
+    </style>
 </head>
     <script src="https://ramadityaade97-maker.github.io/pengembangan-sdm/js/app.js"></script>
 <body>
@@ -77,7 +113,6 @@
 
     <section class="section-1 relative overflow-hidden bg-[#020617] isolate">
         <style>
-            .section-1{ min-height:auto !important; }
             /* This button is bg-white, and the colour was being computed as
                white too, so the label was invisible at every width. The
                text-slate-900 utility in the markup was losing the cascade against
@@ -87,12 +122,30 @@
             .hero-cta-primary:hover{ transform:translateY(-2px); box-shadow:0 16px 32px rgba(37,99,235,.35); }
             .hero-cta-secondary{ transition: all .25s ease; }
             .hero-cta-secondary:hover{ transform:translateY(-2px); }
+
+            /* Laptop pendek: rapatkan hero supaya seluruh isinya masuk frame. */
+            @media (min-width:1024px) and (max-height:900px){
+                #heroElegant{ padding-top:88px; padding-bottom:20px; }
+                #heroElegant h1{ font-size:clamp(2.1rem, 3.4vw, 2.85rem); line-height:1.04; }
+                #heroElegant h1 + div{ margin-top:.875rem; }
+                #heroElegant p.mt-5{ margin-top:.875rem; font-size:.8125rem; line-height:1.55; }
+                #heroElegant .mt-5{ margin-top:.75rem; }
+                #heroElegant .mt-6{ margin-top:.75rem; }
+                #heroElegant .mt-8{ margin-top:.875rem; }
+                #heroElegant .mt-10{ margin-top:1rem; }
+                #heroElegant .max-w-\[380px\]{ max-width:340px; }
+                #heroElegant .w-\[112px\]{ width:84px; height:84px; }
+                #heroElegant .w-\[112px\] img{ width:70px; height:70px; }
+                #heroElegant .p-7{ padding:1rem 1.25rem; }
+                #heroElegant ul a{ min-height:38px; padding-top:.45rem; padding-bottom:.45rem; }
+                #heroElegant .mt-10 > div{ padding:.75rem 1rem; }
+            }
         </style>
         <div class="pointer-events-none absolute inset-0 overflow-hidden">
             <div class="absolute inset-0" style="background:radial-gradient(120% 80% at 12% 0%, #10306b 0%, #020617 58%);"></div>
         </div>
 
-        <div id="heroElegant" class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-32 pb-10 sm:pb-12">
+        <div id="heroElegant" class="section-fit relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-32 pb-10 sm:pb-12">
             <div class="mt-8 grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
                 <div class="lg:col-span-7" style="font-family: 'Plus Jakarta Sans', 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;">
                     <h1 class="m-0 display-type display-type-xl text-white">
@@ -204,9 +257,24 @@
             @media (prefers-reduced-motion: reduce) {
               #program .program-card, #program .program-card * { transition: none !important; transform: none !important; }
             }
+
+            /* Laptop pendek: kartu dan header dirapatkan agar satu frame. */
+            @media (min-width:1024px) and (max-height:900px){
+                #program h2{ font-size:2.25rem; }
+                #program .max-w-2xl{ font-size:.8125rem; margin-top:.5rem; }
+                #program .mb-8{ margin-bottom:1rem; }
+                #program .program-card{ min-height:390px; }
+                #program .program-card > div:first-child{ height:168px; }
+                #program .program-card > div:last-child{ padding:.875rem 1rem; }
+                #program .program-card h3{ font-size:1rem; margin-bottom:.25rem; }
+                #program .program-card p{ font-size:.75rem; margin-bottom:.75rem; line-height:1.5; }
+                #program .pc-footer{ padding-top:.5rem; }
+                #programTrack{ padding-top:.5rem; padding-bottom:.5rem; }
+                #program .mt-6{ margin-top:.75rem; }
+            }
         </style>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-fit max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <!-- Header & Nav Buttons -->
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
                 <div>
@@ -569,9 +637,40 @@
             #tentang-kami .about-cta-arrow { transition: transform .2s ease; }
             #tentang-kami .about-cta:hover .about-cta-arrow { transform: translateX(3px); }
         }
+
+        /* Laptop: rapatkan masthead, foto, daftar, dan kartu visi-misi agar
+           seluruh section muat dalam satu frame 100vh. */
+        @media (min-width:1024px) and (max-height:860px){
+            #tentang-kami .mt-7{ margin-top:.875rem; }
+            #tentang-kami .mt-12{ margin-top:1.5rem; }
+            #tentang-kami .mt-16{ margin-top:1.5rem; }
+            #tentang-kami .about-figure img{ max-height:210px; object-fit:cover; object-position:center 20%; }
+            #tentang-kami .about-figure figcaption{ margin-top:.5rem; font-size:12px; }
+            #tentang-kami dl.mt-8{ margin-top:1rem; }
+            #tentang-kami dl > div{ padding-top:.5rem; padding-bottom:.5rem; }
+            #tentang-kami .about-lead{ margin-top:1rem; padding:1.1rem 1.25rem; }
+            #tentang-kami .about-lead p:last-child{ font-size:.875rem; }
+            #tentang-kami .about-item > div{ padding-top:.6rem; padding-bottom:.6rem; }
+            #tentang-kami .about-display.mt-5{ font-size:1.125rem; }
+            #tentang-kami .mt-16 > div{ padding:1.35rem; }
+            #tentang-kami .mt-16 ol li{ padding-top:.45rem; padding-bottom:.45rem; }
+        }
+
+        /* Laptop sangat pendek: foto dan baris dirapatkan lebih jauh. */
+        @media (min-width:1024px) and (max-height:900px){
+            #tentang-kami .mt-12{ margin-top:1rem; }
+            #tentang-kami .mt-16{ margin-top:1rem; }
+            #tentang-kami .about-figure img{ max-height:150px; }
+            #tentang-kami .about-figure figcaption{ display:none; }
+            #tentang-kami .about-lead{ padding:.9rem 1.1rem; }
+            #tentang-kami .about-item > div{ padding-top:.35rem; padding-bottom:.35rem; }
+            #tentang-kami .mt-16 > div{ padding:1rem; }
+            #tentang-kami .mt-16 ol li{ padding-top:.3rem; padding-bottom:.3rem; }
+            #tentang-kami .about-display.mt-5{ font-size:1rem; }
+        }
     </style>
 
-    <div class="max-w-[1140px] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="section-fit max-w-[1140px] mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Masthead: title left, standfirst right, closed by a double rule
              that echoes the newsroom section further down the page. -->
@@ -753,13 +852,6 @@
 ========================================= -->
 <section id="berita-terkini" class="relative py-20 bg-[#F7F5F0] text-slate-800 overflow-hidden font-sans border-t border-[#E7E3DA]">
     <style>
-        /* ================================================================
-           Berita Terkini: editorial newsroom skin.
-           Paper ground, Fraunces serif display, hairline rules, numbered
-           stories, monochrome photos. Scoped to this section (and its
-           lightbox) so the rest of the page keeps its own identity while
-           the gallery/filter/slider JS keeps working unchanged.
-           ================================================================ */
         #berita-terkini .news-display {
             font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
             font-weight: 600;
@@ -868,9 +960,27 @@
             #galleryTrack .gallery-card img { transition: none; filter: grayscale(100%); }
             #galleryTrack .gallery-card:hover img { filter: grayscale(100%); }
         }
+
+        /* Laptop pendek: masthead, tab, dan kartu berita dirapatkan. */
+        @media (min-width:1024px) and (max-height:900px){
+            #berita-terkini .news-display{ font-size:2.25rem; line-height:1.08; }
+            #berita-terkini .pb-5{ padding-bottom:.75rem; }
+            #berita-terkini .mb-6{ margin-bottom:.75rem; }
+            #berita-terkini .mt-3{ margin-top:.5rem; }
+            #berita-terkini .max-w-2xl{ font-size:.8125rem; }
+            #berita-terkini .gallery-card > div:first-child{ height:168px; }
+            #berita-terkini .gallery-card > div:last-child{ padding:.875rem 1rem; }
+            #berita-terkini .gallery-card h3{ font-size:.9375rem; }
+            #berita-terkini .gallery-card p{ font-size:.75rem; }
+            #berita-terkini .gallery-card .mt-4{ margin-top:.5rem; }
+            #berita-terkini .gallery-card .pt-4{ padding-top:.5rem; }
+            #berita-terkini .mt-6{ margin-top:.75rem; }
+            #berita-terkini .pt-4{ padding-top:.5rem; }
+            #galleryTrack{ padding-top:.5rem; padding-bottom:.5rem; }
+        }
     </style>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="section-fit max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Masthead -->
         <div class="border-b-2 border-slate-900 pb-5 mb-6">
             <div>
@@ -2234,6 +2344,17 @@ document.addEventListener('DOMContentLoaded', function() {
                 transform:translateY(-2px);
             }
 
+            @media (min-width:1024px) and (max-height:900px){
+                .section-4 .pt-8{ padding-top:1rem; }
+                .section-4 .p-5{ padding:.9rem 1rem; }
+                .section-4 .py-10{ padding-top:1rem; padding-bottom:1rem; }
+                .section-4 .mt-6{ margin-top:.875rem; }
+                .section-4 .mt-5{ margin-top:.75rem; }
+                .section-4 .space-y-2\.5 > * + *{ margin-top:.4rem; }
+                .section-4 .footer-contact-row{ padding:.5rem .625rem; }
+                .section-4 .rounded-xl iframe{ height:105px; }
+            }
+
             @media (prefers-reduced-motion: reduce){
                 .footer-cta-about,
                 .footer-cta-about .cta-arrow,
@@ -2242,6 +2363,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 .footer-cta-maps:hover{ transform:none; }
             }
         </style>
+        <div class="section-fit">
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10">
             <div class="relative overflow-hidden rounded-xl border border-white/35 bg-white/[0.04] p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
                 <div>
@@ -2313,6 +2435,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 </div>
             </div>
         </div>
+        </div>
         <div class="relative border-t border-white/10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
                 <p class="m-0 text-xs text-slate-400 text-center sm:text-left">&copy; <span id="footerYear"></span> Denpasar Institute, Pusat Kajian Publik.</p>
@@ -2320,6 +2443,59 @@ document.addEventListener('DOMContentLoaded', function() {
         </div>
         <script>document.getElementById('footerYear').textContent = new Date().getFullYear();</script>
     </section>
+
+    <script>
+        /* Tiap section dipaksa setinggi 100vh di laptop. Bila tinggi alami
+           isinya melebihi frame, isi itu diperkecil (scale) secukupnya agar
+           semuanya tetap terlihat, tanpa memotong konten dan tanpa
+           memunculkan scrollbar di dalam section. */
+        (function () {
+            var laptop = window.matchMedia('(min-width: 1024px)');
+            var sections = document.querySelectorAll('body > section');
+
+            function fitSection(section) {
+                var content = section.querySelector(':scope > .section-fit');
+                if (!content) return;
+
+                content.style.transform = '';
+                if (!laptop.matches) return;
+
+                var styles = getComputedStyle(section);
+                var available = section.clientHeight
+                    - parseFloat(styles.paddingTop)
+                    - parseFloat(styles.paddingBottom)
+                    - 6;
+
+                var needed = content.getBoundingClientRect().height;
+                if (!needed || available <= 0) return;
+
+                var scale = Math.min(1, available / needed);
+                if (scale < 0.999) {
+                    content.style.transform = 'scale(' + scale.toFixed(4) + ')';
+                }
+            }
+
+            function fitAll() {
+                sections.forEach(fitSection);
+            }
+
+            var frame = 0;
+            function schedule() {
+                cancelAnimationFrame(frame);
+                frame = requestAnimationFrame(fitAll);
+            }
+
+            window.addEventListener('resize', schedule);
+            window.addEventListener('orientationchange', schedule);
+            window.addEventListener('DOMContentLoaded', schedule);
+            window.addEventListener('load', schedule);
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(schedule);
+            }
+            setTimeout(schedule, 300);
+            schedule();
+        })();
+    </script>
 
 </body>
 </html>
