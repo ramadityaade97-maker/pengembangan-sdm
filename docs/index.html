@@ -640,13 +640,15 @@
 
         /* Laptop: rapatkan masthead, foto, daftar, dan kartu visi-misi agar
            seluruh section muat dalam satu frame 100vh. */
-        @media (min-width:1024px) and (max-height:860px){
-            #tentang-kami .mt-7{ margin-top:.875rem; }
+        @media (min-width:1024px) and (max-height:1000px){
+            #tentang-kami h2{ font-size:2.5rem; }
+            #tentang-kami h3{ font-size:1.375rem; }
+            #tentang-kami .mt-7{ margin-top:.75rem; }
             #tentang-kami .mt-12{ margin-top:1.5rem; }
             #tentang-kami .mt-16{ margin-top:1.5rem; }
-            #tentang-kami .about-figure img{ max-height:210px; object-fit:cover; object-position:center 20%; }
-            #tentang-kami .about-figure figcaption{ margin-top:.5rem; font-size:12px; }
-            #tentang-kami dl.mt-8{ margin-top:1rem; }
+            #tentang-kami .mt-8{ margin-top:1rem; }
+            #tentang-kami .mt-5{ margin-top:.7rem; }
+            #tentang-kami .about-figure img{ max-height:230px; object-fit:cover; }
             #tentang-kami dl > div{ padding-top:.5rem; padding-bottom:.5rem; }
             #tentang-kami .about-lead{ margin-top:1rem; padding:1.1rem 1.25rem; }
             #tentang-kami .about-lead p:last-child{ font-size:.875rem; }
@@ -1728,9 +1730,6 @@
 document.addEventListener('DOMContentLoaded', function() {
     const track = document.getElementById('galleryTrack');
 
-    /* Every visit tells the day's stories in a different order. The cards are
-       shuffled before anything else reads the track, so the dots, the lightbox
-       paging and the category filters all follow along without noticing. */
     const shuffled = Array.from(track.querySelectorAll('.gallery-card'));
     for (let i = shuffled.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
@@ -2347,12 +2346,11 @@ document.addEventListener('DOMContentLoaded', function() {
             @media (min-width:1024px) and (max-height:900px){
                 .section-4 .pt-8{ padding-top:1rem; }
                 .section-4 .p-5{ padding:.9rem 1rem; }
-                .section-4 .py-10{ padding-top:1rem; padding-bottom:1rem; }
-                .section-4 .mt-6{ margin-top:.875rem; }
-                .section-4 .mt-5{ margin-top:.75rem; }
-                .section-4 .space-y-2\.5 > * + *{ margin-top:.4rem; }
-                .section-4 .footer-contact-row{ padding:.5rem .625rem; }
-                .section-4 .rounded-xl iframe{ height:105px; }
+                .section-4 .py-10{ padding-top:1.25rem; padding-bottom:1.25rem; }
+                .section-4 .py-4{ padding-top:.6rem; padding-bottom:.6rem; }
+                .section-4 .mt-6{ margin-top:1rem; }
+                .section-4 .gap-8{ row-gap:1rem; }
+                .section-4 .footer-cta-about{ min-height:40px; padding:.65rem 1.3rem; }
             }
 
             @media (prefers-reduced-motion: reduce){
@@ -2435,11 +2433,11 @@ document.addEventListener('DOMContentLoaded', function() {
                 </div>
             </div>
         </div>
-        </div>
         <div class="relative border-t border-white/10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
                 <p class="m-0 text-xs text-slate-400 text-center sm:text-left">&copy; <span id="footerYear"></span> Denpasar Institute, Pusat Kajian Publik.</p>
             </div>
+        </div>
         </div>
         <script>document.getElementById('footerYear').textContent = new Date().getFullYear();</script>
     </section>
